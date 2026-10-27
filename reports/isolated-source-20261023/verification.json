@@ -1,0 +1,69 @@
+{
+  "status": "complete_scoped_verification",
+  "source_snapshot": "outputs/cmpe401-intent-results-20261023/source",
+  "selected_snapshot_files": 350,
+  "snapshot_file_hashes_verified_before_copy": true,
+  "source_code_and_configs_unchanged": true,
+  "source_and_config_count": 127,
+  "copied_reports_rewritten_by_existing_tests": [],
+  "passed_command_checks": 14,
+  "passed": [
+    "ts-restoration-help",
+    "yolo-cached-diagnostics",
+    "yolo-reproduction-config",
+    "yolo-portable-loss",
+    "yolo-cached-known-box-ap",
+    "yolo-bounded-cli-safety",
+    "ts-file-restoration",
+    "ts-file-restoration-offline-cache",
+    "ts-file-restoration-corrupt-refusal",
+    "ts-file-restoration-missing-offline-refusal",
+    "ts-file-restoration-partial-refusal",
+    "ts-protocol-synthetic-grid",
+    "ts-import-origin",
+    "yolo-import-origin"
+  ],
+  "blocked": [
+    {
+      "name": "ts-synthetic-restoration",
+      "reason": "sandbox denies127.0.0.1 loopback socket bind",
+      "log": "logs/ts-synthetic-restoration.log"
+    }
+  ],
+  "real_training_calls": 0,
+  "real_model_inference_calls": 0,
+  "original_dataset_access": false,
+  "real_test_or_confirmation_values_accessed": false,
+  "actual_participant_access": false,
+  "bytecode_writes_disabled": true,
+  "numerical_threads": 2,
+  "import_origins_in_disposable_tree": true,
+  "dependency_install": {
+    "status": "blocked",
+    "fresh_stdlib_venv_created": true,
+    "existing_environments_modified": false,
+    "offline_default_cache": "sandbox deniesexternal uv-cache lock",
+    "fresh_workspace_cache_public_PyPI": "DNS failure: pypi.org",
+    "retries_after_DNS_failure": 0,
+    "observed_failures": "dependency-install-refusals.json"
+  },
+  "limits": [
+    "Source-only/synthetic acceptance, not clean-clone full retraining.",
+    "Fresh venv proves stdlib restoration and cached diagnostics only. Numerical/config/plot/AP checks explicitly reuse recorded installed project environments.",
+    "File-URL restoration verifies CLI byte/hash/extraction semantics; original HTTP-loopback E2E remains blocked by sandbox bind denial.",
+    "The protocol fixture has3601 generated FordA TRAIN rows,10 generated TEST rows and generated weather through2015; no original data values were read.",
+    "Historical full-data/final commands were not run."
+  ],
+  "command_receipts": [
+    "checks.json",
+    "supplemental-checks.json"
+  ],
+  "environment_receipts": [
+    "fresh-stdlib-environment.json",
+    "time-series-benchmark-environment.json",
+    "yolo-detection-environment.json"
+  ],
+  "replay_existing_output_refused": true,
+  "local_evidence_root": "../../outputs/isolated-ts-yolo-20261023",
+  "project_scope": "yolo-detection"
+}

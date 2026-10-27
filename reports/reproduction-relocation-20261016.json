@@ -1,0 +1,21 @@
+{
+  "scope": "Selected-source relocation QA, not a complete publication package or fresh dependency installation",
+  "status": "complete",
+  "selected_source_file_count": 32,
+  "selected_source_bytes": 106176,
+  "checks": [
+    {
+      "name": "yolo-config-relocation",
+      "returncode": 0,
+      "wall_seconds": 0.3913660410325974,
+      "log": "yolo-config-relocation.log"
+    }
+  ],
+  "source_inventory_sha256": "18524f6268042d9f2436de1a566fb702e0d585ba3d1a53b90b1c42bd52b5045f",
+  "full_source_inventory": "../../outputs/reproduction-audit-20261016/receipt.json",
+  "fresh_dependency_install_tested": false,
+  "full_training_tested": false,
+  "models_loaded": 0,
+  "official_final_scoring": false,
+  "real_human_materials_copied": false
+}

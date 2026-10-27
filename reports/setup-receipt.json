@@ -1,0 +1,109 @@
+{
+  "purpose": "CMPE 401 YOLO data preparation and tiny feasibility check, not a baseline",
+  "dataset": {
+    "source": "Ultralytics GitHub release mirror of VisDrone2019-DET",
+    "source_docs": "https://docs.ultralytics.com/datasets/detect/visdrone/",
+    "splits": {
+      "train": {
+        "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip",
+        "sha256": "86a77eba93137bfc16e4993860de9245b0675c0dba0d3ab98fb458699e256f84",
+        "bytes": 1549875511,
+        "images": 6471,
+        "labels": 6471,
+        "boxes": 343204,
+        "ignored_regions": 10345,
+        "degenerate_boxes_skipped": 1
+      },
+      "val": {
+        "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip",
+        "sha256": "abeea063037e5d20398837deb11084e652402a34ddf4f207bdf541a6f2a35ef9",
+        "bytes": 81638851,
+        "images": 548,
+        "labels": 548,
+        "boxes": 38759,
+        "ignored_regions": 1410,
+        "degenerate_boxes_skipped": 0
+      },
+      "test": {
+        "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-dev.zip",
+        "sha256": "b28a94b06dfd9e36ce77ff8155fb82b9d2c030f198a76105933bd56c6ea6a68d",
+        "bytes": 311251787,
+        "images": 1610,
+        "labels": 1610,
+        "boxes": 75102,
+        "ignored_regions": 2445,
+        "degenerate_boxes_skipped": 0
+      }
+    }
+  },
+  "smoke": {
+    "purpose": "pipeline feasibility only; one epoch, 8 training and 4 validation images",
+    "versions": {
+      "python": "3.12.14",
+      "ultralytics": "8.4.163",
+      "torch": "2.14.0"
+    },
+    "model": "yolo11n.pt",
+    "device": "cpu",
+    "imgsz": 320,
+    "batch": 2,
+    "nominal_batch_size": 2,
+    "train_threads": 2,
+    "prediction_threads": 8,
+    "selected_images": {
+      "train": [
+        "0000002_00005_d_0000014.jpg",
+        "0000002_00448_d_0000015.jpg",
+        "0000003_00231_d_0000016.jpg",
+        "0000007_04999_d_0000036.jpg",
+        "0000007_05499_d_0000037.jpg",
+        "0000007_05999_d_0000038.jpg",
+        "0000008_00889_d_0000039.jpg",
+        "0000008_01999_d_0000040.jpg"
+      ],
+      "val": [
+        "0000001_02999_d_0000005.jpg",
+        "0000001_03499_d_0000006.jpg",
+        "0000001_03999_d_0000007.jpg",
+        "0000001_04527_d_0000008.jpg"
+      ]
+    },
+    "seconds": {
+      "load": 0.03,
+      "train_including_validation": 3.56,
+      "reload_and_predict": 0.15
+    },
+    "peak_process_rss_bytes": 672235520,
+    "source_checkpoint": {
+      "path": "/private/tmp/cmpe401-yolo-setup/yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+    },
+    "trained_checkpoint": {
+      "path": "/private/tmp/cmpe401-yolo-setup/outputs/smoke/weights/best.pt",
+      "sha256": "992e9966c3b2079ddb69f993aaf3e155875ab22cb6ba676bfba020a26b6f8a6f"
+    },
+    "finite_train_losses": [
+      3.07058,
+      5.23276,
+      1.54334
+    ],
+    "train_batches": 4,
+    "optimizer_steps": 4,
+    "optimizer_changed_weight": true,
+    "raw_output_shape": [
+      1,
+      14,
+      2100
+    ],
+    "raw_output_reload_matches": true,
+    "prediction_boxes": 0,
+    "prediction_reload_matches": true
+  },
+  "execution_root": "/private/tmp/cmpe401-yolo-setup",
+  "execution_note": "Sandbox monitoring stalled Desktop execution during package reads. Same code, project venv, source dataset and pretrained weights were used from writable scratch; 12 image/label pairs were copied into scratch.",
+  "copied_checkpoint": {
+    "path": "/Users/joaquinalmora/Desktop/ubc/cmpe_401/yolo-detection/outputs/smoke/weights/best.pt",
+    "sha256": "992e9966c3b2079ddb69f993aaf3e155875ab22cb6ba676bfba020a26b6f8a6f"
+  },
+  "attempts": "Direct Desktop attempt stopped before training; first scratch acceptance checked one parameter that did not change; second scratch attempt exposed zero optimizer steps at default nbs=64. Failed logs retained under outputs/."
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "resolution": 640,
+      "epochs": 20,
+      "all_original_CSV_rows_match_exported_plot_receipt": true,
+      "original_csv_sha256": "a173dc034259d29c00195550562b70d36b39886eddaf66cbfe54d2bf42d7fb67"
+    },
+    {
+      "resolution": 320,
+      "epochs": 20,
+      "all_original_CSV_rows_match_exported_plot_receipt": true,
+      "original_csv_sha256": "bac199752ced7656b9a66284fc9e08982b72ba2b190bbbb2ecfac54904da89ab"
+    }
+  ],
+  "new_plot_receipt_sha256": "9c6da394d68a601079f4e8135882b2f9832af86fe88cb2a899e1ca75698e8bdd",
+  "historical_plotter_and_history_receipt_unchanged": true,
+  "no_model_run": true
+}

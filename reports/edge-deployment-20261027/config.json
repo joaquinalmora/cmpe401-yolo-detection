@@ -1,0 +1,146 @@
+{
+ "study": "edge-deployment-v1",
+ "protocol": "docs/edge-deployment-study-20261027.md",
+ "checkpoints": {
+  "640": {
+   "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/overnight-640-20261014/train/weights/best.pt",
+   "sha256": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1"
+  },
+  "320": {
+   "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/overnight-320-20261014/train/weights/best.pt",
+   "sha256": "a9d595d8981d288300eaddc8067f0152d2d47e8b2945a070eeb31509bb2bf9c6"
+  }
+ },
+ "data": {
+  "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/data/VisDrone",
+  "train": "images/train",
+  "val": "images/val",
+  "names": {
+   "0": "pedestrian",
+   "1": "people",
+   "2": "bicycle",
+   "3": "car",
+   "4": "van",
+   "5": "truck",
+   "6": "tricycle",
+   "7": "awning-tricycle",
+   "8": "bus",
+   "9": "motor"
+  }
+ },
+ "schedule": [
+  {
+   "resolution": "640",
+   "configuration": "T32",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "T32-mt",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "O32",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "C16-cpu",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "C16-ne",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "C8-ne",
+   "mode": "full"
+  },
+  {
+   "resolution": "640",
+   "configuration": "T32",
+   "mode": "latency_rect"
+  },
+  {
+   "resolution": "640",
+   "configuration": "T32",
+   "mode": "latency"
+  },
+  {
+   "resolution": "320",
+   "configuration": "C8-ne",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "C16-ne",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "C16-cpu",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "O32",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "T32-mt",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "T32",
+   "mode": "full"
+  },
+  {
+   "resolution": "320",
+   "configuration": "T32",
+   "mode": "historical_val"
+  },
+  {
+   "resolution": "320",
+   "configuration": "T32",
+   "mode": "latency_rect"
+  },
+  {
+   "resolution": "320",
+   "configuration": "T32",
+   "mode": "latency"
+  }
+ ],
+ "gate": {
+  "resolution": "640",
+  "expected": 0.1485071010368237,
+  "tolerance": 1e-06
+ },
+ "cooldown_seconds": 30,
+ "raw_images": 8,
+ "validation": {
+  "batch": 1,
+  "rect": false,
+  "conf": 0.001,
+  "iou": 0.7,
+  "max_det": 902
+ },
+ "latency": {
+  "images": 32,
+  "warmups": 3,
+  "passes": 3,
+  "conf": 0.25,
+  "iou": 0.7,
+  "max_det": 300
+ },
+ "limits": {
+  "gross_seconds": 10800,
+  "configuration_seconds": 1200,
+  "rss_bytes": 3000000000,
+  "sample_seconds": 0.2
+ }
+}

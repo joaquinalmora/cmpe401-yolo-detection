@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": [
+    "Relocated source-only plotting, fixed endpoint arithmetic and model-import isolation",
+    "Existing output refused without changing prior artifacts",
+    "Incomplete, reordered, nonfinite and impossible AP histories refused before output"
+  ],
+  "subprocess_cases": 6,
+  "synthetic": true,
+  "model_calls": 0,
+  "source_sha256": {
+    "plot_retained_horizon.py": "d223c9fd2237376a59387e48088e9e0c18f1bb8599cdb39759f5d31076f00f76",
+    "tests/e2e_portable_horizon_report.py": "74c1b22bc90ec025b482b3c71b3542f6c743a1f9624271ccd69fc07b134ed5af"
+  }
+}

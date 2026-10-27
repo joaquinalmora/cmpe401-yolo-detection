@@ -1,0 +1,22 @@
+{
+  "status": "copied",
+  "rows": 80,
+  "selected_fields": [
+    "epoch",
+    "map50_95",
+    "map50",
+    "train",
+    "validation"
+  ],
+  "original_verification_sha256": "294629814736684735568d3c97444e0729b60ae358752ab395aa12b23bfc7303",
+  "source_result_sha256": {
+    "640": "feeebc9e583884314e6f261a8e3a5b696a372329e3655aa1548ff3f6d950a738",
+    "320": "d7b4f45f4174f6fb7f6d9fef2adfd447c21026c2aea575b43bd5af8bfed48bfa"
+  },
+  "history_sha256": "b4b6793b1b93cf9543c5d7ef9c51f1d4f8625758d84ff4e390a0ed4f8302643e",
+  "extraction_script_sha256": "e796c752417e4f51511b9dea49d95b10185c1691bf8e56ea3e7bb0f217e692e0",
+  "model_calls": 0,
+  "quality_scoring": false,
+  "raw_predictions_or_targets_opened": false,
+  "scope": "Selective retained development log copy; original per-class AP arrays and artifact path tables omitted"
+}

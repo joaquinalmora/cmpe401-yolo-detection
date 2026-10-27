@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "scope": "matched full-budget YOLO11n resolution comparison on Ultralytics validation metrics",
+  "runs": {
+    "640": {
+      "status": "complete",
+      "completed_epochs": 20,
+      "selected_epoch": 20,
+      "metrics": {
+        "metrics/precision(B)": 0.38014,
+        "metrics/recall(B)": 0.29128,
+        "metrics/mAP50(B)": 0.26804,
+        "metrics/mAP50-95(B)": 0.1485,
+        "val/box_loss": 1.53228,
+        "val/cls_loss": 1.135,
+        "val/dfl_loss": 0.90313
+      },
+      "wall_seconds": 21535.863043,
+      "peak_sampled_tree_rss_bytes": 1191936000,
+      "checkpoint_sha256": {
+        "best.pt": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1",
+        "last.pt": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1"
+      },
+      "checkpoint_metadata": {
+        "best.pt": {
+          "epoch": 19,
+          "best_fitness": 0.1485,
+          "metrics/mAP50-95(B)": 0.1485
+        },
+        "last.pt": {
+          "epoch": 19,
+          "best_fitness": 0.1485,
+          "metrics/mAP50-95(B)": 0.1485
+        }
+      },
+      "csv_sha256": "a173dc034259d29c00195550562b70d36b39886eddaf66cbfe54d2bf42d7fb67",
+      "source_config_sha256": "46f33dd88716fa283bbb0c332a3201a29a95501dca7c8d7ae9d6e82d7d1bde2c",
+      "runner_sha256": "bed33f405c3dd4504d178dc669133800b5d9ed1b6ee513b933fdb280775ef8a9",
+      "source_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "test_dev_scored": false
+    },
+    "320": {
+      "status": "complete",
+      "completed_epochs": 20,
+      "selected_epoch": 16,
+      "metrics": {
+        "metrics/precision(B)": 0.23031,
+        "metrics/recall(B)": 0.14734,
+        "metrics/mAP50(B)": 0.11296,
+        "metrics/mAP50-95(B)": 0.05669,
+        "val/box_loss": 2.07867,
+        "val/cls_loss": 1.39951,
+        "val/dfl_loss": 0.84692
+      },
+      "wall_seconds": 6484.323295,
+      "peak_sampled_tree_rss_bytes": 789987328,
+      "checkpoint_sha256": {
+        "best.pt": "a9d595d8981d288300eaddc8067f0152d2d47e8b2945a070eeb31509bb2bf9c6",
+        "last.pt": "26689fbac66c455477f2219e26195230c553a5d8b0f9e492cf8e0c0027bc18f3"
+      },
+      "checkpoint_metadata": {
+        "best.pt": {
+          "epoch": 15,
+          "best_fitness": 0.05669,
+          "metrics/mAP50-95(B)": 0.05669
+        },
+        "last.pt": {
+          "epoch": 19,
+          "best_fitness": 0.05669,
+          "metrics/mAP50-95(B)": 0.05583
+        }
+      },
+      "csv_sha256": "bac199752ced7656b9a66284fc9e08982b72ba2b190bbbb2ecfac54904da89ab",
+      "source_config_sha256": "d814d682940fd381cf58e5115efa27e806009970e34fe88b1fead91dc2d5a1f9",
+      "runner_sha256": "bed33f405c3dd4504d178dc669133800b5d9ed1b6ee513b933fdb280775ef8a9",
+      "source_checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "test_dev_scored": false
+    }
+  },
+  "time_ratio_640_to_320": 3.321219819438383,
+  "validation_map50_95_percentage_point_difference_640_minus_320": 9.181000000000001,
+  "checks": [
+    "both full20-epoch runs complete without resource stop",
+    "same source weights, data contents, optimizer/augmentation/seed/epoch settings",
+    "resolved configurations differ only in resolution and run output/data file paths",
+    "CSV metrics finite for all20epochs",
+    "checkpoint hashes match receipts",
+    "embedded best/last checkpoint epochs and fitness agree with CSV selection",
+    "queue stages ran sequentially and finished before cutoff"
+  ],
+  "test_dev_scored": false,
+  "verification_method": "saved JSON/CSV/hash and static pickle metadata only; no new training or final inference"
+}

@@ -1,0 +1,114 @@
+{
+  "status": "independently_verified",
+  "started_at": "2026-10-24T19:48:27.174487+00:00",
+  "elapsed_seconds": 14.963509625056759,
+  "numerical_thread_environment": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": "2"
+  },
+  "source_hashes": 238,
+  "input_hashes": 4,
+  "raw_source_files_hashed": 14038,
+  "independent_view_files_hashed": 14038,
+  "original_pretrained_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "original_final_candidate_sha256_unchanged": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1",
+  "four_endpoint_checkpoint_hashes_verified": true,
+  "endpoint_reconstruction": {
+    "640/20": {
+      "metrics/precision(B)": 0.3914144369479144,
+      "metrics/recall(B)": 0.2847227256404913,
+      "metrics/mAP50(B)": 0.26896582990507495,
+      "metrics/mAP50-95(B)": 0.14991398649623333,
+      "fitness": 0.14991398649623333,
+      "images": 548,
+      "predictions": 458151,
+      "targets": 38759,
+      "max_predictions_per_image": 902,
+      "max_ap_array_abs_difference": 0.0
+    },
+    "640/40": {
+      "metrics/precision(B)": 0.38913118343168784,
+      "metrics/recall(B)": 0.3114805281544697,
+      "metrics/mAP50(B)": 0.2902425481907243,
+      "metrics/mAP50-95(B)": 0.16227060876510657,
+      "fitness": 0.16227060876510657,
+      "images": 548,
+      "predictions": 460171,
+      "targets": 38759,
+      "max_predictions_per_image": 902,
+      "max_ap_array_abs_difference": 0.0
+    },
+    "320/20": {
+      "metrics/precision(B)": 0.32934070208128485,
+      "metrics/recall(B)": 0.14996827185804062,
+      "metrics/mAP50(B)": 0.11777478415509206,
+      "metrics/mAP50-95(B)": 0.0596134477974296,
+      "fitness": 0.0596134477974296,
+      "images": 548,
+      "predictions": 463464,
+      "targets": 38759,
+      "max_predictions_per_image": 902,
+      "max_ap_array_abs_difference": 0.0
+    },
+    "320/40": {
+      "metrics/precision(B)": 0.3417282004359384,
+      "metrics/recall(B)": 0.16701633668500063,
+      "metrics/mAP50(B)": 0.12915398563682268,
+      "metrics/mAP50-95(B)": 0.06625924332549142,
+      "fitness": 0.06625924332549142,
+      "images": 548,
+      "predictions": 466496,
+      "targets": 38759,
+      "max_predictions_per_image": 902,
+      "max_ap_array_abs_difference": 0.0
+    }
+  },
+  "trajectory_summaries": {
+    "640": {
+      "epoch20": 0.14991398649623333,
+      "epoch40": 0.16227060876510657,
+      "change": 0.01235662226887324,
+      "historical_peak_epoch_not_selected": 38,
+      "history_peak": 0.16241073904706327,
+      "epoch35_to40_change_descriptive": 0.0003840047724284201,
+      "last_five_range_descriptive": [
+        0.16201991165349283,
+        0.16241073904706327
+      ],
+      "worker_seconds": 48324.38497012481,
+      "peak_rss_bytes": 1205714944
+    },
+    "320": {
+      "epoch20": 0.0596134477974296,
+      "epoch40": 0.06625924332549142,
+      "change": 0.0066457955280618194,
+      "historical_peak_epoch_not_selected": 37,
+      "history_peak": 0.06638490718712341,
+      "epoch35_to40_change_descriptive": 0.00013873255225707593,
+      "last_five_range_descriptive": [
+        0.06603903513918256,
+        0.06638490718712341
+      ],
+      "worker_seconds": 12635.146709584165,
+      "peak_rss_bytes": 784433152
+    }
+  },
+  "resolution_gap_epoch20": 0.09030053869880372,
+  "resolution_gap_epoch40": 0.09601136543961515,
+  "charged_seconds": 63659.531679708976,
+  "manifest_sha256": "937400e67816f1c1eff5d3a79ed66482346eab720c9af71c0f05a25949c68e60",
+  "ending_sha256": "79c87323e9cbc39b9228046820b5acc829fbcaac96fb64305f77d124cb13a6f3",
+  "review_source_sha256": "9362d0c800cdfcff11ea00e10a55e06d8b9666603b6fe9a896a101906bf54073",
+  "model_calls": 0,
+  "training_calls": 0,
+  "test_dev_accessed": false,
+  "limitations": [
+    "Checkpoint bytes verified without deserialization or new forwards.",
+    "Process cleanup is verified from receipts; live identity verification belongs to main.",
+    "Original raw image/label bytes and independent copies checked; original label-cache preservation has source/isolation evidence, not a separately retained before/after cache hash.",
+    "Single-seed development observations; late-history summaries are descriptive, with no endpoint reselection.",
+    "Elapsed time measures this complete cached reconstruction; earlier source review and a 1.709-second raw-AP probe were not included."
+  ]
+}

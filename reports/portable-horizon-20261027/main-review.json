@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "scope": "Main cached byte/arithmetic checks and visual inspection of two actual figures; no model/scoring rerun",
+  "plotter_sha256": "d223c9fd2237376a59387e48088e9e0c18f1bb8599cdb39759f5d31076f00f76",
+  "history_sha256": "b4b6793b1b93cf9543c5d7ef9c51f1d4f8625758d84ff4e390a0ed4f8302643e",
+  "endpoint_arithmetic_exact": true,
+  "figures_visually_inspected": [
+    "horizon-comparison.png",
+    "loss-histories.png"
+  ],
+  "model_calls": 0,
+  "final_scoring": false
+}

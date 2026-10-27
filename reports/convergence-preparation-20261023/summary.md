@@ -1,0 +1,13 @@
+# New forty-epoch horizon study — October 23, 2026
+
+**The fresh 640-pixel trajectory is active**, followed automatically by 320 within the same frozen family. Each is 40 epochs from the original pretrained bytes, seed 401/batch2/nbs2, fixed controls and explicit validation max_det 902 / conf 0.001 / NMS IoU 0.7. The primary endpoint is epoch 40−20 within each new 40-epoch trajectory. A 40-epoch LR schedule differs from the historical 20-epoch schedule from the beginning; this is not a resumed run or a pure historical extra 20-epoch effect. No new performance conclusion is available yet.
+
+[Preparation verification](verification.json) binds 238 sources, 41 installed distribution versions, original pretrained bytes and separate raw/copied inventories of 14,038 files each (6,471 TRAIN / 548 validation images plus labels). The private dataset view contains independent copied images/labels and fresh study-owned caches. The earlier unactivated preparation remains preserved; it was superseded to isolate label caches and possible JPEG repair from original files. No final/test-dev example or existing trained final candidate was accessed or changed.
+
+Twenty actual process/tiny-training cases passed before freeze, including random unpretrained two-epoch training, exact numbered full-float endpoints, same-pass precision evidence, effective CPU workers 0, raw/view/cache preservation and control failure paths. Required original inputs/copies are rechecked after loader construction before training updates and before/after stages. Model processing started only after protocol/source/input freeze and fresh activation.
+
+The fixed cap is 72,000 seconds (20hours):1,800QA +54,000640 +15,300320 + at least 900 report/controller. CPU 2, sampled owned-tree RSS ≤3GB, 5GB disk reserve, global compute lock and owned sleep guard. Activation uses the current user's“all time you need” instruction for further Astra-reviewed worthwhile work; no assistant-derived daytime-only approval gate applies. Absolute cutoff is recorded in [launch](launch.json). No cap reset, automatic resume, new seed or horizon extension. An incomplete run is execution evidence, not a negative convergence finding.
+
+The first worker reached actual training with 2 threads, 0 effective loader workers and complete 6,471/548 counts. Preserve bound source/protocol/runtime while active; do not launch a duplicate. Inspect `outputs/convergence-isolated-main-20261023/ending.json` and cached endpoint verification when complete, then obtain independent interpretation. The historical640final candidate and exposed test-dev closure remain unchanged.
+
+[Prospective protocol](../../docs/convergence-study-20261023.md) · [Current handoff](../../../HANDOFF.md)

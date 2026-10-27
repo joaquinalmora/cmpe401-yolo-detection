@@ -1,0 +1,3 @@
+run_id,status,hypothesis,change,seed,map50,map50_95,precision,recall,train_seconds,inference_ms,output_path
+baseline,planned,Establish reference,YOLO11n at 640 pixels,401,,,,,,,
+resolution,planned,More pixels may recover small objects,Change image size only after baseline,401,,,,,,,

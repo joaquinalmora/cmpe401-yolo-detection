@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "relocated_checkout_with_spaces": true,
+  "historical_inputs_unchanged": true,
+  "only_config_data_pointer_changed": true,
+  "test_dev_excluded": true,
+  "existing_output_refused": true,
+  "missing_split_refused": true,
+  "models_loaded": 0,
+  "training_started": false,
+  "script_sha256": "0e27fc9ce2c9e9cd679def4de8ad50a06f80647a33186ca047fa8f7e162955d2"
+}

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "condition": "full640",
+      "original_GT_and_input_hashes": true,
+      "atomic_per_image_matches_aggregate": true,
+      "AP_recomputed_from_statistics": true,
+      "independent_confidence_order_error_analyzer_matches_area_recall_and_FP": true,
+      "all_1644_times_verified": true
+    },
+    {
+      "condition": "full960",
+      "original_GT_and_input_hashes": true,
+      "atomic_per_image_matches_aggregate": true,
+      "AP_recomputed_from_statistics": true,
+      "independent_confidence_order_error_analyzer_matches_area_recall_and_FP": true,
+      "all_1644_times_verified": true
+    }
+  ],
+  "validation_images": 548,
+  "filename_prefix_groups": 76,
+  "model_inference_calls": 0,
+  "metrics": {
+    "delta_mAP50-95": 0.03296154270375698,
+    "mean_pipeline_latency_ratio": 1.9888766678178709,
+    "paired_image_ratio_median": 2.0232427519032203,
+    "paired_image_ratio_p90": 2.200926471127735,
+    "small_recall_delta": 0.08572180847062363,
+    "large_recall_delta": -0.017790262172284632
+  },
+  "control_sha256": "9149492ad2d6dc164715602dd29d75e41351a26853de2eb97ae836cd3eb0f4c6"
+}

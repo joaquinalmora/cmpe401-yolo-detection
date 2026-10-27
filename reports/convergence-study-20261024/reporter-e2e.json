@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "known fixed endpoint and gap arithmetic",
+    "complete real report process and two figures",
+    "model imports forbidden",
+    "overwrite refusal preserves report",
+    "synthetic evidence requires explicit label",
+    "incomplete study refused before output",
+    "changed endpoint artifact refused before output"
+  ],
+  "synthetic_only": true
+}

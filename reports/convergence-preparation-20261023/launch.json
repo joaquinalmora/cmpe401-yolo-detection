@@ -1,0 +1,25 @@
+{
+  "status": "running",
+  "prepared": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023",
+  "exec_session_id": 38925,
+  "controller_pid": 42099,
+  "controller_created": 1792803746.272977,
+  "worker_pid": 42120,
+  "worker_created": 1792803753.244025,
+  "stages": [
+    "640",
+    "320"
+  ],
+  "epochs_each": 40,
+  "seconds_cap": 72000,
+  "absolute_cutoff": "2026-10-24T21:06:40.017097+00:00",
+  "actual_start_settings": {
+    "train_threads": 2,
+    "effective_workers": 0,
+    "train_images": 6471,
+    "val_images": 548
+  },
+  "test_dev_accessed": false,
+  "final_candidate_changed": false,
+  "source_or_runtime_edits_forbidden_while_active": true
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "endpoint_metrics_and_deltas_exactly_equal": true,
+  "rows": 80,
+  "model_calls": 0,
+  "history_sha256": "b4b6793b1b93cf9543c5d7ef9c51f1d4f8625758d84ff4e390a0ed4f8302643e",
+  "original_results_sha256": "5020bf13cf659c6d0f72be74860d3365483800056da39ba5c51ac7efbbfae014",
+  "portable_metrics_sha256": "4b8f21256510d3d9e0c7f4de7f162f20387d39eedffaedd6f49b39f38ff413ec",
+  "limitations": [
+    "Retained log arithmetic, not new AP matching or model reproduction",
+    "No new final/test-dev access"
+  ],
+  "production_figures_visually_inspected": true,
+  "plotter_sha256": "d223c9fd2237376a59387e48088e9e0c18f1bb8599cdb39759f5d31076f00f76",
+  "test_sha256": "74c1b22bc90ec025b482b3c71b3542f6c743a1f9624271ccd69fc07b134ed5af",
+  "font_cache_location": "outputs/portable-horizon-final-QA-20261027/actual-plot-font-cache (not part of source report)"
+}

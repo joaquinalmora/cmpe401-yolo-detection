@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "no_additional_model_inference": true,
+  "checks": [
+    "all4cells completed and hashes match",
+    "same548validation images/38759GT",
+    "epoch20 and effective902 cap/twoCPUthreads",
+    "fullprecision cache arrays match exact AP inputs",
+    "AP independently recomputed within1e-12"
+  ],
+  "cells": [
+    {
+      "cell": "train320-infer320",
+      "images": 548,
+      "GT": 38759,
+      "mAP50": 0.11267014447327357,
+      "mAP50_95": 0.055903741297332984,
+      "cache_exactly_matches_ap_inputs": true
+    },
+    {
+      "cell": "train320-infer640",
+      "images": 548,
+      "GT": 38759,
+      "mAP50": 0.1739650764727051,
+      "mAP50_95": 0.08981882639679557,
+      "cache_exactly_matches_ap_inputs": true
+    },
+    {
+      "cell": "train640-infer320",
+      "images": 548,
+      "GT": 38759,
+      "mAP50": 0.12493336687817133,
+      "mAP50_95": 0.06393325134268425,
+      "cache_exactly_matches_ap_inputs": true
+    },
+    {
+      "cell": "train640-infer640",
+      "images": 548,
+      "GT": 38759,
+      "mAP50": 0.26811067466014593,
+      "mAP50_95": 0.1485071010368237,
+      "cache_exactly_matches_ap_inputs": true
+    }
+  ],
+  "receipt_sha256": "755a69371d46fdd3145f527a6669f1ee0b4d364b50cb2921cca702ec45d2d6c2",
+  "runtime_seconds": 63.07840737502556,
+  "peak_rss_bytes": 688619520
+}

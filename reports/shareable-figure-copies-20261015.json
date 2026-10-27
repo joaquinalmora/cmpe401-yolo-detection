@@ -1,0 +1,41 @@
+{
+  "scope": "byte-identical copies of already inspected generated visualizations; original caches/results untouched",
+  "source_images": "VisDrone2019-DET validation images, see data provenance; final figure is aggregate confusion",
+  "copies": {
+    "outputs/validation-analysis-640-20261015/example-1.jpg": {
+      "copy": "reports/figures/validation-errors-640-1-20261015.jpg",
+      "sha256": "f2b51efae3ca01c781a7c7a5a2b005d1bcf02dfc1ee17876cc8fe60c0e2b9580",
+      "bytes": 215034
+    },
+    "outputs/validation-analysis-640-20261015/example-2.jpg": {
+      "copy": "reports/figures/validation-errors-640-2-20261015.jpg",
+      "sha256": "d30a5a62dcbf901f3097585718189650cb678ffd40c88265ee5c01b8e2a269e8",
+      "bytes": 209778
+    },
+    "outputs/validation-analysis-640-20261015/example-3.jpg": {
+      "copy": "reports/figures/validation-errors-640-3-20261015.jpg",
+      "sha256": "b31df0784441179147a27df7d7d132c4d99994810e9e41ad999d4b009253d5fe",
+      "bytes": 213192
+    },
+    "outputs/validation-analysis-320-20261015/example-1.jpg": {
+      "copy": "reports/figures/validation-errors-320-1-20261015.jpg",
+      "sha256": "be09c37ea0715323fd3e7f0dac82c21af0734751cf1f81da79af6c36553a3211",
+      "bytes": 212209
+    },
+    "outputs/validation-analysis-320-20261015/example-2.jpg": {
+      "copy": "reports/figures/validation-errors-320-2-20261015.jpg",
+      "sha256": "875a281401650c0b1c5bda9130a0d163807526d72773c00a843a431f3db9c7d8",
+      "bytes": 212151
+    },
+    "outputs/validation-analysis-320-20261015/example-3.jpg": {
+      "copy": "reports/figures/validation-errors-320-3-20261015.jpg",
+      "sha256": "e89af8e20f8627de9f346ea8a8d90e5dca0716657d4388a04cdfda0bfb31f2e8",
+      "bytes": 209472
+    },
+    "outputs/final-test-dev-640-20261015/evaluation/confusion_matrix_normalized.png": {
+      "copy": "reports/figures/final-confusion-actual-cap461-20261015.png",
+      "sha256": "1bcdc320eb385f74a5f1cc434eb1bcdf412989dff1cc69d2fd5bf2d9aefbe2c5",
+      "bytes": 288050
+    }
+  }
+}

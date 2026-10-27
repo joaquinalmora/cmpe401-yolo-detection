@@ -1,0 +1,10 @@
+{
+  "installed_version": "8.4.163",
+  "metrics_source_sha256": "ba950563522fc3f5d630cc9217c229ce385c12468bade847dde518fcbf587c97",
+  "validator_source_sha256": "b15fcb084c41eb71d9c76a69f2499afceeecec0f05d1aee98dd1243c4cf4f75a",
+  "metrics_lines": [
+    885,
+    886
+  ],
+  "new_model_evaluation": false
+}

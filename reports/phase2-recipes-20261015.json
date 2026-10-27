@@ -1,0 +1,44 @@
+{
+  "scope": "Portableweight-freereciperecord; converted-labelvalidationonly; historicaltestdevclosed",
+  "checkpoint_sha256": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1",
+  "validation_images": 548,
+  "selected_inference_condition": "full960",
+  "conditions": [
+    "full640",
+    "full960"
+  ],
+  "controls": {
+    "batch": 1,
+    "square_preprocessing": true,
+    "confidence_inference": 0.001,
+    "NMS_iou": 0.7,
+    "actual_max_det": 902,
+    "CPU_threads": 2,
+    "timing_repetitions_per_image": 3,
+    "warmup_calls_total": 6
+  },
+  "diagnostics": {
+    "confidence": 0.25,
+    "same_class_match_iou": 0.5,
+    "small_area_less_than": 1024,
+    "large_area_at_least": 9216,
+    "matcher": "descendingconfidence/highestIoUunmatchedsame-classGT; preserveindicesandties"
+  },
+  "posthoc_uncertainty": {
+    "groups": 76,
+    "group_definition": "filename.split(underscore,1)[0],lexicographicsort",
+    "seed": 422,
+    "replicates": 10000,
+    "statistics": "pooledsmall/largeTPdifferencesoverGT;pooledFPdeltaoverimages;sumimage-mean-time960/sumimage-mean-time640",
+    "undefined": "reportwithoutredraw",
+    "LOO": true,
+    "independent_scenes_verified": false
+  },
+  "input_config_sha256": "044c3dc0706e019244421ff79384f52e76a974e8c556986a5e9fcee1512bdbc5",
+  "original_result_sha256": "0ee02fcca2c76199d13223dc81012402eacc81d5b00addf026c2a43ed36c8b03",
+  "cached_prediction_sha256": {
+    "full640": "c56ece6ce3ef74b02e34de20c56ed222b02427818049ab44dae579505df2e0bc",
+    "full960": "7159263ce89eb54e95ddba13999f7601224a2cd90fe8748ca274ef466750eb08"
+  },
+  "cluster_draw_sha256": "83be2d083c4d586ae48dcd4c1d6c0d657fa9be0ba85f31927eb53767d5b865dc"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "frozen_ready_before_activation",
+  "manifest_sha256": "937400e67816f1c1eff5d3a79ed66482346eab720c9af71c0f05a25949c68e60",
+  "protocol": "docs/convergence-study-20261023.md",
+  "process_and_tiny_training_checks": 20,
+  "real_training_started": false,
+  "source_bindings": 238,
+  "input_bindings": 4,
+  "raw_and_view_files_each": 14038,
+  "counts": {
+    "train": 6471,
+    "val": 548
+  },
+  "all_view_copies_hash_verified": true,
+  "private_label_caches_initially_absent": true,
+  "runtime_distribution_versions": 41,
+  "seconds_cap": 72000,
+  "worker_caps": {
+    "640": 54000,
+    "320": 15300
+  },
+  "absolute_cutoff": "2026-10-24T21:06:40.017097+00:00",
+  "authorization": "Existing user all-time-needed instruction; Astra judged worthwhile, no repeated approval required.",
+  "historical_runner_and_final_unchanged": true
+}

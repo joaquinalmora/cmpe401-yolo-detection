@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "evidence": "recorded",
+  "rows": 80,
+  "model_calls": 0,
+  "source_history_sha256": "b4b6793b1b93cf9543c5d7ef9c51f1d4f8625758d84ff4e390a0ed4f8302643e",
+  "original_result_sha256": {
+    "640": "feeebc9e583884314e6f261a8e3a5b696a372329e3655aa1548ff3f6d950a738",
+    "320": "d7b4f45f4174f6fb7f6d9fef2adfd447c21026c2aea575b43bd5af8bfed48bfa"
+  },
+  "plotter_sha256": "d223c9fd2237376a59387e48088e9e0c18f1bb8599cdb39759f5d31076f00f76",
+  "figures": {
+    "loss-histories.svg": "7f5be1862625dd347a7785a69d47492e589c99c78370a68a80c88deded76ec57",
+    "loss-histories.png": "94a83deb6a3d21fd72004359a2782cc0dca49126b78c854eb56104f5821e7799",
+    "horizon-comparison.svg": "39c2686e7974923d5cdc81685a85a02e4c09e5e6aa44482e2406cea077bc6acc",
+    "horizon-comparison.png": "f8c68bee261befcee612717ca594e9ef413bab8140f67208300f0639bdd29353"
+  }
+}

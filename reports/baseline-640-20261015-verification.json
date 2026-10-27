@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "scope": "completed 640px training and Ultralytics validation evidence; not official VisDrone challenge metrics",
+  "run": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/overnight-640-20261014",
+  "completed_epochs": 20,
+  "training_batches": 64720,
+  "train_images": 6471,
+  "validation_images": 548,
+  "best_epoch": 20,
+  "checkpoint_epoch_zero_based": 19,
+  "checkpoint_best_fitness": 0.1485,
+  "best_validation_metrics": {
+    "metrics/precision(B)": 0.38014,
+    "metrics/recall(B)": 0.29128,
+    "metrics/mAP50(B)": 0.26804,
+    "metrics/mAP50-95(B)": 0.1485
+  },
+  "wall_seconds": 21535.863043,
+  "peak_sampled_tree_rss_bytes": 1191936000,
+  "checkpoint_sha256": {
+    "best.pt": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1",
+    "last.pt": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1"
+  },
+  "results_csv_sha256": "a173dc034259d29c00195550562b70d36b39886eddaf66cbfe54d2bf42d7fb67",
+  "source_config_sha256": "46f33dd88716fa283bbb0c332a3201a29a95501dca7c8d7ae9d6e82d7d1bde2c",
+  "runner_sha256": "bed33f405c3dd4504d178dc669133800b5d9ed1b6ee513b933fdb280775ef8a9",
+  "test_dev_scored": false,
+  "verification_method": "CSV, JSON, file hashes, and static pickle opcode metadata; no checkpoint deserialization or model inference",
+  "checks": [
+    "complete receipt agrees with 20 CSV epochs and 64720 batches",
+    "finite CSV metrics",
+    "maximum validation mAP50-95 is epoch20",
+    "best/last file hashes match receipt and each other",
+    "embedded zero-based checkpoint epoch19 and best fitness match selected CSV row",
+    "runner/config hashes match",
+    "local train/validation image counts match protocol",
+    "dedicated data YAML excludes test-dev and download hook"
+  ]
+}

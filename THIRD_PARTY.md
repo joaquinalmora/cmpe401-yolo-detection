@@ -1,0 +1,5 @@
+# Sources and retained notices
+
+- Ultralytics implementation and pretrained starting model: the version/asset identity is pinned in `requirements.lock.txt` and `reports/setup-receipt.json`; upstream project https://github.com/ultralytics/ultralytics . The installed distribution’s original notice is copied verbatim to `third_party_notices/Ultralytics-LICENSE.txt`. This is a retained dependency notice, not a license grant for the new assignment source.
+- VisDrone source/annotation archives: https://github.com/VisDrone/VisDrone-Dataset ; archive URLs/hashes, conversion counts and ignored-category treatment are recorded in `reports/setup-receipt.json` and the preparation implementation. Dataset archives, labels/images and binary model weights are excluded from the source candidate. The report’s illustrative validation figures derive from VisDrone; preserve source attribution when choosing what to publish.
+- Dependency packages retain their own notices. No global license has been selected for new project code. Publication destination, visibility, included artifacts and licensing remain subject to human review.

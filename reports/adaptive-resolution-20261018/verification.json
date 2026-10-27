@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "decision": "stopped_oracle",
+  "result_sha256": "dd6e9ac3a129198dc42bfaf2cf9f23e3f7ae8cb8c2d65b6c599b1414aeec7ac9",
+  "source_output": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/adaptive-resolution-verified-20261018",
+  "control_sha256": "4053941cf62e943aee8a653e8174a40b934551a2b9d08d9cd06c248ac971ff7e",
+  "config_sha256": "4df265efa95eb5b5cad78bd95e733bcf6f77e786e32fd40ba84fa843d85cde3b",
+  "retained_net_gain": 1484,
+  "full960_net_gain": 2279,
+  "fraction": 0.6511627906976745,
+  "target": 0.7,
+  "gate_pass": false,
+  "fixed_rule_calculated": false,
+  "new_model_calls": 0,
+  "official_scoring_equivalence_verified": false,
+  "historical_refusal_preserved": true
+}

@@ -1,0 +1,96 @@
+{
+  "status": "verified_complete",
+  "synthetic": false,
+  "runs": {
+    "640": {
+      "epoch20": {
+        "metrics/precision(B)": 0.3914144369479144,
+        "metrics/recall(B)": 0.2847227256404913,
+        "metrics/mAP50(B)": 0.26896582990507495,
+        "metrics/mAP50-95(B)": 0.14991398649623333,
+        "fitness": 0.14991398649623333
+      },
+      "epoch40": {
+        "metrics/precision(B)": 0.38913118343168784,
+        "metrics/recall(B)": 0.3114805281544697,
+        "metrics/mAP50(B)": 0.2902425481907243,
+        "metrics/mAP50-95(B)": 0.16227060876510657,
+        "fitness": 0.16227060876510657
+      },
+      "delta_mAP50_95": 0.01235662226887324,
+      "delta_mAP50": 0.021276718285649365,
+      "descriptive_peak_epoch": 38,
+      "descriptive_peak_mAP50_95": 0.16241073904706327,
+      "worker_seconds": 48324.38497012481,
+      "peak_sampled_tree_rss_bytes": 1205714944
+    },
+    "320": {
+      "epoch20": {
+        "metrics/precision(B)": 0.32934070208128485,
+        "metrics/recall(B)": 0.14996827185804062,
+        "metrics/mAP50(B)": 0.11777478415509206,
+        "metrics/mAP50-95(B)": 0.0596134477974296,
+        "fitness": 0.0596134477974296
+      },
+      "epoch40": {
+        "metrics/precision(B)": 0.3417282004359384,
+        "metrics/recall(B)": 0.16701633668500063,
+        "metrics/mAP50(B)": 0.12915398563682268,
+        "metrics/mAP50-95(B)": 0.06625924332549142,
+        "fitness": 0.06625924332549142
+      },
+      "delta_mAP50_95": 0.0066457955280618194,
+      "delta_mAP50": 0.01137920148173062,
+      "descriptive_peak_epoch": 37,
+      "descriptive_peak_mAP50_95": 0.06638490718712341,
+      "worker_seconds": 12635.146709584165,
+      "peak_sampled_tree_rss_bytes": 784433152
+    }
+  },
+  "resolution_gap": {
+    "20": 0.09030053869880372,
+    "40": 0.09601136543961515
+  },
+  "charged_seconds": 63659.531679708976,
+  "cap_seconds": 72000,
+  "model_calls": 0,
+  "test_dev_accessed": false,
+  "final_candidate_changed": false,
+  "cached_checks": {
+    "640": {
+      "status": "verified",
+      "endpoint_epochs": [
+        20,
+        40
+      ],
+      "within_trajectory_differences": {
+        "metrics/precision(B)": -0.0022832535162265466,
+        "metrics/recall(B)": 0.026757802513978413,
+        "metrics/mAP50(B)": 0.021276718285649365,
+        "metrics/mAP50-95(B)": 0.01235662226887324
+      },
+      "primary_mAP50_95_difference": 0.01235662226887324,
+      "model_calls": 0,
+      "additional_validation_passes": 0,
+      "test_dev_accessed": false
+    },
+    "320": {
+      "status": "verified",
+      "endpoint_epochs": [
+        20,
+        40
+      ],
+      "within_trajectory_differences": {
+        "metrics/precision(B)": 0.012387498354653526,
+        "metrics/recall(B)": 0.017048064826960002,
+        "metrics/mAP50(B)": 0.01137920148173062,
+        "metrics/mAP50-95(B)": 0.0066457955280618194
+      },
+      "primary_mAP50_95_difference": 0.0066457955280618194,
+      "model_calls": 0,
+      "additional_validation_passes": 0,
+      "test_dev_accessed": false
+    }
+  },
+  "scope": "within each new forty-epoch trajectory; single-seed development evidence"
+}

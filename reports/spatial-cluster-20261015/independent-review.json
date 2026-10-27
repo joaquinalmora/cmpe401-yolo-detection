@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "reviewer": "Astra independent read-only cached audit",
+  "result_sha256": "d13bd6899c3eeda2dbfe1f95bf50520e393403c4cda3fce781fc8e73d65614c9",
+  "groups": 76,
+  "paired_images": 548,
+  "bootstrap_draws": 10000,
+  "independent_multiplicity_weighted_bootstrap_matches": true,
+  "all_304_LOO_values_match": true,
+  "frozen_inputs_and_receipts_verified": true,
+  "undefined_replicates": 0,
+  "small_LOO_pp": [
+    8.32,
+    8.77
+  ],
+  "large_LOO_pp": [
+    -2.34,
+    -1.31
+  ],
+  "no_model_inference": true,
+  "recommendation": "retainselectedsetting; stopresolutiongrid; tradeoffconditionalonexposedvalidation/unverifiedprefixproxies"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "relocated_source_only": true,
+  "new_CSV_paths_and_retained_receipt_supported": true,
+  "all_20_rows_and_losses_exact": true,
+  "both_resolution_figures_rendered": true,
+  "historical_input_bytes_unchanged": true,
+  "existing_output_refused": true,
+  "incomplete_and_nonfinite_histories_refused_before_output": true,
+  "real_training_or_inference": false,
+  "script_sha256": "1ef2fc01d64a01283eec3f8820876e49fde47516118fa81cddb7d92b8575022a"
+}

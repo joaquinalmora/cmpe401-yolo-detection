@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "no_model_execution": true,
+  "input_and_analysis_hashes_verified": true,
+  "paired_seed_draw_sha256": "83be2d083c4d586ae48dcd4c1d6c0d657fa9be0ba85f31927eb53767d5b865dc",
+  "cluster_table_and_point_recomputed": true,
+  "all_bootstrap_and_LOO_recomputed": true,
+  "result_sha256": "d13bd6899c3eeda2dbfe1f95bf50520e393403c4cda3fce781fc8e73d65614c9",
+  "config_sha256": "1f1bcb66b1c980b3303f8daa1c5567665522f3e54d8612b28228ca17ade7395c",
+  "report_source_sha256": "1fb3a90ffd87d652140a46d92b4930cd8b00787282fd1ded9e7fc2e0f09c1ffa",
+  "supervised_wall_seconds": 2.4787514170166105,
+  "peak_tree_rss_bytes": 913047552
+}

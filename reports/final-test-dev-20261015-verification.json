@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_inference_passes": 1,
+  "recovery_inference_passes": 0,
+  "original_receipt_status": "partial",
+  "reason": "Inference complete; NumPy int64 JSON export failed; original receipt retained. Library resolved max_det461 contrary to requested300.",
+  "freeze_sha256": "e800325cc6e99aab4cd9002b9a248c28690ed99970c75ec9738345fe8365ef0b",
+  "claim_sha256": "946c4510f08f6c596e18f1f171dd257ced7c5b014daf2ec0f99c33c21c3aa4b4",
+  "executed_source_sha256": "ac90c4a1f7e5e9f73187f61fc5869c41971f1c14e50418a0e4c89c64fc880167",
+  "predictions_sha256": "fa8f3c2ce99d28b868c4d9fb99299f0160cfafac626e703a70cbbbf56af18fac",
+  "integrity_sha256": "3fe1730e3cfbbd0552a3e1c23c44745ac30dd4026355aacae012f078b4768d0b",
+  "original_receipt_sha256": "be29fcdf2b0ec7d07c30c1fb11d8bdf7025157178e20a5b6b3d9cfd05ad9456c",
+  "recovery_control_sha256": "fcd3a868e6109bc09a23d0cf428ffba000439557b2ad516cd54ea826eba9574d",
+  "actual_recovered_metrics_sha256": "5eb50c26ef5c787fb4ee63830a3bce9e000200077e2c073fef217460482e4ae3",
+  "predeclared_cap_recovered_metrics_sha256": "e8932a94185536c1e78304788f254e1f36b8bec99f90e4f89f2e5397d73ad2e5",
+  "checks": [
+    "frozen model hash unchanged",
+    "executed source snapshot matches original freeze",
+    "one-time durable claim retained",
+    "all1610images/75102GT present in integrity and recovery",
+    "10class counts sum correctly",
+    "no further model inference or optimizer updates",
+    "runtime461 and predeclared300 separated",
+    "cachedAP E2E known-box and cap checks passed"
+  ],
+  "limitations": [
+    "Exported bbox coordinates rounded to0.001pixel and confidence to0.00001; original unrounded tensor metrics not recoverable exactly.",
+    "Cached original-pixel geometry can differ slightly from in-memory letterbox geometry.",
+    "Training-time validation cap902 versus original final461 versus frozen requested300.",
+    "Converted-label AP differs from official ignored-region/500-detection VisDrone toolkit."
+  ]
+}

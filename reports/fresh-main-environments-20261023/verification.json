@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "observed_at": "2026-10-24T02:22:32.040865+00:00",
+  "snapshot_source_files": 712,
+  "plan_sha256": "0d972a929c4ed329bcc9bea0f19b9614eda596a4d7f857b9f92ed1eec2b80614",
+  "installation_seconds": 351.7712277919054,
+  "seconds_cap": 900,
+  "completed_commands": 17,
+  "source_bindings_rechecked": true,
+  "all_main_pins_and_fresh_import_origins_verified": true,
+  "acceptance_checks": 6,
+  "pretrained_model_calls": 0,
+  "scientific_training_calls": 0,
+  "synthetic_logistic_test_fit": true,
+  "real_data_access": false,
+  "final_scoring": false,
+  "fresh_ultralytics_files_matching_frozen_research_implementation": 230,
+  "limitations": [
+    "Three main dependency locks and selected source acceptance paths, not optional MiniRocket/reporting environments.",
+    "No full scientific retraining, public media/model bootstrap or portability across hardware verified.",
+    "The712-file snapshot predates the new YOLO horizon launcher; main lock bytes remain unchanged."
+  ],
+  "local_receipts": {
+    "installation": "outputs/fresh-source-reproduction-20261023/ending.json",
+    "commands": "outputs/fresh-source-reproduction-20261023/runtime/commands.json",
+    "acceptance": "outputs/fresh-source-acceptance-20261023/receipt.json"
+  },
+  "project": "yolo-detection",
+  "project_main_pins_verified": 41,
+  "python": "3.12.15",
+  "fresh_prefix": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv",
+  "import_origins": {
+    "numpy": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/numpy/__init__.py",
+    "matplotlib": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/matplotlib/__init__.py",
+    "yaml": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/yaml/__init__.py",
+    "torch": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/torch/__init__.py",
+    "torchvision": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/torchvision/__init__.py",
+    "ultralytics": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/yolo-detection/.venv/lib/python3.12/site-packages/ultralytics/__init__.py"
+  },
+  "main_lock_sha256": "ad3fc25a2d61fa289f79d3e7cac57c05025ee640aa43fab4f4b9acbe86d1ab5b",
+  "receipt_sha256": {
+    "installation": "588b91913a96d3cea87f17cec64e07325d4ead3de1dd77110bee20ad5435b81b",
+    "commands": "82fded61eff56bbff612edcb92b932dcbeaee91e4e4d44df5b4d97d06282ec0f",
+    "acceptance": "403157aac563144aefbe5f762aa6ada8cf18d31235b96f064c1247983ea7e7e9"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "table lists every configuration with resource class and faithfulness; figure written; no recommendation wording",
+    "failed, capped and unattempted rows stay in the table and are never plotted",
+    "existing report output is never overwritten"
+  ],
+  "inputs": "runner QA results (public weights, synthetic images)"
+}

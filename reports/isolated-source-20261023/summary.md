@@ -1,0 +1,9 @@
+# Isolated source verification — October 23, 2026
+
+The verified source snapshot `outputs/cmpe401-intent-results-20261023/source` was copied to a disposable sibling-layout tree under the implementation directory. This project was checked from that tree; original source/data/final outcomes were not used as test fixtures. [Verification](verification.json) records exact scope and limits. Detailed commands, logs and artifacts remain locally at `../../../outputs/isolated-ts-yolo-20261023/`.
+
+Fourteen bounded checks across the two assigned projects passed. Time-series checks covered public restoration CLI byte/hash semantics using local `file://` fixtures, named-ZIP extraction, offline/corrupt/missing/partial refusals, and the existing preparation/protocol E2E with generated weather/FordA data. YOLO checks covered relocated train/validation configuration, retained loss plotting, known-box cached AP, pure cached diagnostics and bounded CLI safety. All 350 copied file hashes remained unchanged; import origins point into disposable copies.
+
+A clean standard-library environment ran restoration/cached diagnostics. Numerical/configuration/plot checks explicitly reused installed environments. A fresh numerical dependency installation failed at public-PyPI DNS. The existing HTTP restoration E2E was blocked by sandbox loopback binding; the local file transport verifies restoration semantics but does not establish HTTP behavior in this runtime. No real model inference, training, original TEST values or participant data were accessed. Full fresh dependency setup/retraining remains unverified.
+
+Historical outputs and protocols remain preserved. These checks improve evidence for portability but do not make ignored caches, weights or operational receipts part of a remote clone. Publication/submission remain separately authorized actions.

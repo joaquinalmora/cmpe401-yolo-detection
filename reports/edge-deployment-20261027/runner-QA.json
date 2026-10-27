@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": [
+    "all six configurations export from a copy, validate with identical settings, time 4x2 images and record backend evidence",
+    "activation is single-use; expired deadlines, changed checkpoints and overwrites are refused",
+    "per-configuration memory/time caps stop and record; the gross cap leaves the rest unattempted; no children survive",
+    "a failed historical-settings setup gate stops before the matrix"
+  ],
+  "pretrained_public_weights": true,
+  "course_candidate_used": false,
+  "visdrone_used": false,
+  "test_dev_used": false,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/.venv-edge/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/tests/e2e_edge_benchmark.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/edge-benchmark-QA-20261027"
+  ]
+}

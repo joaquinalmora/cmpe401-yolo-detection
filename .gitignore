@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.venv-edge/
+__pycache__/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+!data/visdrone.yaml
+outputs/*
+!outputs/README.md
+*.pt
+*.onnx
+*.keras
+*.h5
+*.csv.zip
+jena_climate_*.csv

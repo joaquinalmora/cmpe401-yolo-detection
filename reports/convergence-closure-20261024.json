@@ -1,0 +1,7 @@
+{
+  "status": "all_recorded_owned_identities_ended",
+  "observed_at": "2026-10-24T19:50:55.138064+00:00",
+  "identities_checked": 12,
+  "matching_live_identities": [],
+  "no_signals_sent": true
+}

@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "conditions": [
+    {
+      "condition": "full640",
+      "cache_sha256": "3d095f9eac0cf7f94658fba750b6feccc2942066ce6d840aafd1f77001646d5c",
+      "AP_recomputed": true,
+      "independent_existing_error_analyzer_area_recall_and_FP_match": true,
+      "GT_original_labels_match": true,
+      "all_96_times_match": true
+    },
+    {
+      "condition": "full960",
+      "cache_sha256": "4c847bdc9ce9a96aa0531ec80c6fbcd4bfe7cc9d6aefbcd21579107ad051eca3",
+      "AP_recomputed": true,
+      "independent_existing_error_analyzer_area_recall_and_FP_match": true,
+      "GT_original_labels_match": true,
+      "all_96_times_match": true
+    },
+    {
+      "condition": "full1280",
+      "cache_sha256": "c43f3791aa6acb761b707124427ec7dcef7bd007c013b09d626e9872fce9e65c",
+      "AP_recomputed": true,
+      "independent_existing_error_analyzer_area_recall_and_FP_match": true,
+      "GT_original_labels_match": true,
+      "all_96_times_match": true
+    },
+    {
+      "condition": "tiles",
+      "cache_sha256": "5ec1db6ac4c0b149bff15718b90ea3ceebcb71f5b36aa1ea0d04992b5ec50d73",
+      "AP_recomputed": true,
+      "independent_existing_error_analyzer_area_recall_and_FP_match": true,
+      "GT_original_labels_match": true,
+      "all_96_times_match": true
+    }
+  ],
+  "manifest_and_32_prefixes_match": true,
+  "call_counts_match": true,
+  "gate_independently_recomputed": true,
+  "chosen": "full960",
+  "model_inference_calls": 0,
+  "control_sha256": "35520612f077902638612c5c5acffa4c23d2eb648b9844c0ae3a2d6804cf2d42"
+}

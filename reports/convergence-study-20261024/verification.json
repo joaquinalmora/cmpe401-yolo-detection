@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "model_calls": 0,
+  "source_and_input_bindings_verified": true,
+  "complete_endpoint_and_ledger_checks": true,
+  "evidence_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023/manifest.json": "937400e67816f1c1eff5d3a79ed66482346eab720c9af71c0f05a25949c68e60",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023/ending.json": "79c87323e9cbc39b9228046820b5acc829fbcaac96fb64305f77d124cb13a6f3",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023/ledger/state.json": "5fe4aecc6a335519275b71215cfe44a4185615b7c3947ab99baf00cd3e433818",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023/640/result.json": "feeebc9e583884314e6f261a8e3a5b696a372329e3655aa1548ff3f6d950a738",
+    "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/convergence-isolated-main-20261023/320/result.json": "d7b4f45f4174f6fb7f6d9fef2adfd447c21026c2aea575b43bd5af8bfed48bfa"
+  },
+  "reporter_sha256": "ca87956c980d3cd4ff2eef247329ccc4527785cbc63e26182b0765e13ad20cf9",
+  "figure_sha256": {
+    "loss-histories.svg": "14be230a01eabf979dedaca99a680c5f0fdce89b5e6f727e3c208fde8d422174",
+    "loss-histories.png": "bd171118b75153e53c0f5767f211d23c2b37171506c53d584706a198c5bd98b4",
+    "horizon-comparison.svg": "2467e1aededd02a405084269b383b430775c0654cf019ff0d21e17df6afb89ed",
+    "horizon-comparison.png": "82e802bab390049e1560c204274b814498a6d04f31e30cc24f19459c6fb82d29"
+  }
+}
