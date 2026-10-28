@@ -1,0 +1,29 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      OMP_NUM_THREADS: "2"
+      YOLO_OFFLINE: "true"
+      YOLO_AUTOINSTALL: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # CPU-only PyTorch builds of the locked versions; no GPU, dataset or weights needed.
+      - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple -r requirements.lock.txt
+      - name: data conversion unit test
+        working-directory: tests
+        run: PYTHONPATH=.. python -B -m unittest test_prepare_data
+      - name: report and configuration E2Es (synthetic or retained compact evidence)
+        run: |
+          for t in e2e_portable_horizon_report e2e_portable_loss_plot e2e_reproduction_config e2e_cached_ap e2e_detection_analysis e2e_convergence_report; do
+            echo "::group::$t"
+            python -B tests/$t.py --output "$PWD/outputs/ci-$t"
+            echo "::endgroup::"
+          done
