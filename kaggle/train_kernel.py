@@ -1,0 +1,104 @@
+"""Kaggle GPU training for docs/gpu-retrain-20261121.md.
+
+kaggle/build.py embeds prepare_data.py into a built copy; edit this template, not the copy.
+--smoke trains one CPU epoch on already converted local data, for the process E2E.
+"""
+import argparse
+import hashlib
+import json
+import platform
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+PREPARE_SOURCE = None  # replaced by kaggle/build.py
+PREPARE_SHA256 = None
+ULTRALYTICS = '8.4.163'
+ARCHIVE_SHA256 = {
+    'train': '86a77eba93137bfc16e4993860de9245b0675c0dba0d3ab98fb458699e256f84',
+    'val': 'abeea063037e5d20398837deb11084e652402a34ddf4f207bdf541a6f2a35ef9',
+}
+LABEL_SHA256 = {
+    'train': '38a1facf559c573607c2225ee4a4ae49e15f36d238a43df9c9000703c28acfc6',
+    'val': 'fffb5dcb42173bb5006a536a68c42bd0582e392ea5b03a590e71304ee0c7cd9d',
+}
+NAMES = ['pedestrian', 'people', 'bicycle', 'car', 'van', 'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
+CANDIDATE = dict(epochs=100, imgsz=640, batch=16, seed=401, deterministic=True, workers=4, save_period=10)
+SMOKE = dict(epochs=1, imgsz=320, batch=2, seed=401, deterministic=True, workers=0, device='cpu')
+
+
+def sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def label_digest(directory):
+    files = sorted(Path(directory).glob('*.txt'), key=lambda p: p.name)
+    return hashlib.sha256(''.join(f'{sha256(p)}  {p.name}\n' for p in files).encode()).hexdigest(), len(files)
+
+
+def prepare(work):
+    if hashlib.sha256(PREPARE_SOURCE.encode()).hexdigest() != PREPARE_SHA256:
+        raise SystemExit('Embedded prepare_data.py differs from its recorded hash')
+    script = work / 'prepare_data.py'
+    script.write_text(PREPARE_SOURCE)
+    subprocess.run([sys.executable, '-B', str(script), '--splits', 'train', 'val'], check=True)
+    root = work / 'data' / 'VisDrone'
+    provenance = json.loads((root / 'provenance.json').read_text())
+    for split, expected in ARCHIVE_SHA256.items():
+        if provenance['splits'][split]['sha256'] != expected:
+            raise SystemExit(f'{split} archive differs from the recorded mirror archive')
+    return root, provenance
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--work', type=Path, default=Path('/tmp/yolo'))
+    parser.add_argument('--out', type=Path, default=Path('/kaggle/working'))
+    parser.add_argument('--smoke', type=Path, help='converted local dataset root; trains one CPU epoch')
+    parser.add_argument('--expect', nargs=2, metavar=('TRAIN', 'VAL'), help='label digests for --smoke')
+    args = parser.parse_args()
+    started = time.time()
+    if args.smoke:
+        root, provenance, expected, settings, weights = args.smoke.resolve(), None, dict(zip(['train', 'val'], args.expect)), SMOKE, 'yolo11n.pt'
+    else:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', f'ultralytics=={ULTRALYTICS}'], check=True)
+        args.work.mkdir(parents=True, exist_ok=True)
+        root, provenance = prepare(args.work)
+        expected, settings, weights = LABEL_SHA256, dict(CANDIDATE, device=0), 'yolo11s.pt'
+    digests = {}
+    for split in ('train', 'val'):
+        digest, count = label_digest(root / 'labels' / split)
+        if digest != expected[split]:
+            raise SystemExit(f'{split} labels differ from the local conversion; training not started')
+        digests[split] = dict(sha256=digest, files=count)
+
+    import torch
+    import ultralytics
+    from ultralytics import YOLO
+    if ultralytics.__version__ != ULTRALYTICS:
+        raise SystemExit(f'Ultralytics {ultralytics.__version__} installed; protocol requires {ULTRALYTICS}')
+    args.out.mkdir(parents=True, exist_ok=True)
+    data = args.out / 'data.yaml'
+    data.write_text(f'path: {root}\ntrain: images/train\nval: images/val\nnames:\n'
+                    + ''.join(f'  {i}: {n}\n' for i, n in enumerate(NAMES)))
+    model = YOLO(weights)
+    model.train(data=str(data), project=str(args.out / 'run'), name='train', exist_ok=False, **settings)
+    run = args.out / 'run' / 'train'
+    rows = (run / 'results.csv').read_text().strip().splitlines()[1:]
+    receipt = dict(
+        protocol='docs/gpu-retrain-20261121.md', smoke=bool(args.smoke), settings=settings,
+        pretrained=weights, pretrained_sha256=sha256(weights), labels=digests,
+        archives=provenance and {s: provenance['splits'][s] for s in ('train', 'val')},
+        completed_epochs=len(rows), wall_seconds=round(time.time() - started, 1),
+        checkpoints={p.name: sha256(p) for p in sorted((run / 'weights').glob('*.pt'))},
+        device=torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'cpu',
+        versions=dict(python=platform.python_version(), torch=torch.__version__, ultralytics=ultralytics.__version__),
+        test_dev_downloaded=False,
+    )
+    (args.out / 'receipt.json').write_text(json.dumps(receipt, indent=2) + '\n')
+    print(json.dumps(receipt, indent=2))
+
+
+if __name__ == '__main__':
+    main()
