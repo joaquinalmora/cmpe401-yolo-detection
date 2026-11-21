@@ -23,6 +23,12 @@ LABEL_SHA256 = {
     'train': '38a1facf559c573607c2225ee4a4ae49e15f36d238a43df9c9000703c28acfc6',
     'val': 'fffb5dcb42173bb5006a536a68c42bd0582e392ea5b03a590e71304ee0c7cd9d',
 }
+PRETRAINED_SHA256 = {
+    'yolo11s.pt': '85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5',
+    'yolo11n.pt': '0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1',
+}
+# Kaggle ends sessions at 12 h and may discard outputs then; stop at an epoch boundary first.
+BUDGET_SECONDS = 10.5 * 3600
 NAMES = ['pedestrian', 'people', 'bicycle', 'car', 'van', 'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
 CANDIDATE = dict(epochs=100, imgsz=640, batch=16, seed=401, deterministic=True, workers=4, save_period=10)
 SMOKE = dict(epochs=1, imgsz=320, batch=2, seed=401, deterministic=True, workers=0, device='cpu')
@@ -76,18 +82,31 @@ def main():
     import torch
     import ultralytics
     from ultralytics import YOLO
+    from ultralytics.utils.downloads import attempt_download_asset
     if ultralytics.__version__ != ULTRALYTICS:
         raise SystemExit(f'Ultralytics {ultralytics.__version__} installed; protocol requires {ULTRALYTICS}')
+    weights = attempt_download_asset(weights)
+    if sha256(weights) != PRETRAINED_SHA256[Path(weights).name]:
+        raise SystemExit(f'{weights} differs from the pinned pretrained checkpoint')
     args.out.mkdir(parents=True, exist_ok=True)
     data = args.out / 'data.yaml'
     data.write_text(f'path: {root}\ntrain: images/train\nval: images/val\nnames:\n'
                     + ''.join(f'  {i}: {n}\n' for i, n in enumerate(NAMES)))
     model = YOLO(weights)
+    guard = dict(stopped_early=False)
+
+    def budget(trainer):
+        elapsed = time.time() - started
+        if elapsed + 1.5 * elapsed / (trainer.epoch + 1) > BUDGET_SECONDS and trainer.epoch + 1 < trainer.epochs:
+            trainer.stop = guard['stopped_early'] = True
+
+    model.add_callback('on_fit_epoch_end', budget)
     model.train(data=str(data), project=str(args.out / 'run'), name='train', exist_ok=False, **settings)
     run = args.out / 'run' / 'train'
     rows = (run / 'results.csv').read_text().strip().splitlines()[1:]
     receipt = dict(
         protocol='docs/gpu-retrain-20261121.md', smoke=bool(args.smoke), settings=settings,
+        status='partial' if guard['stopped_early'] else 'complete', budget_seconds=BUDGET_SECONDS,
         pretrained=weights, pretrained_sha256=sha256(weights), labels=digests,
         archives=provenance and {s: provenance['splits'][s] for s in ('train', 'val')},
         completed_epochs=len(rows), wall_seconds=round(time.time() - started, 1),
