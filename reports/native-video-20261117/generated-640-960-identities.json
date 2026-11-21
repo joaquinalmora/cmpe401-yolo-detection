@@ -1,0 +1,26 @@
+{
+  "clip": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-traffic-preview-20261117/traffic.mp4",
+    "sha256": "466b1ba9ddb5a1661c0b91da0f4ee1be17893f6c660c3d033dfc362423958978"
+  },
+  "model640": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-smoke2-20261117/compiled/model.mlmodelc",
+    "sha256": "7968375856859e5d95013da137e6b427d1d009d5da8acec0502c284f6d8dd6df"
+  },
+  "model960": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-960-ui-20261117/compiled/model.mlmodelc",
+    "sha256": "aff3aac2ddcc6845bd0beb89a1e0a578615bfab1999d2a5e34b05ac7e9239798"
+  },
+  "swift": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/native/VideoDemo.swift",
+    "sha256": "47e751107bb9cedc7ff9c297f18ec916482ac7fe573d82421f6b4c68126f951b"
+  },
+  "launcher": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/native_video.py",
+    "sha256": "b4756e53a49f4650a4b217b701c77bac0a05d2ddcd55bdda5de4e6c71b3db3ae"
+  },
+  "checkpoint": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/overnight-640-20261014/train/weights/best.pt",
+    "sha256": "e597b7bb0ffb5f112b4fd5a1fcaeb21ccc8bc3496f6519dcd8ca23af465a38d1"
+  }
+}

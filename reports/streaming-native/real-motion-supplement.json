@@ -1,0 +1,311 @@
+{
+  "design": "delayed trajectory observations, known vehicle identity, no detector inference",
+  "tracks": {
+    "0934_1": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0934/VEHICLE_1_obb.csv",
+      "git_blob": "8ce908ee1da5d9fbc900c3b9c19b418edf4c7b8b",
+      "sha256": "a79fc754ae368cb71a03d95f41e0b49c3002c3646986a900f5e65811c50d2d26"
+    },
+    "0934_2": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0934/VEHICLE_2_obb.csv",
+      "git_blob": "4608575e309a7eae5c131d5d732422b3bc553860",
+      "sha256": "c7acdbb1600fe4b86bbb93570e6a84b3bb104435cdde54cbd968304c835b6c7f"
+    },
+    "0939_1": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0939/VEHICLE_1_obb.csv",
+      "git_blob": "6f66bc06ecdb1964888fd3932eb9370fcaba822e",
+      "sha256": "6f88881b1197bb832136b7e01394444f5265ccd1cf2cb4199e594d28c2f0206d"
+    },
+    "0939_2": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0939/VEHICLE_2_obb.csv",
+      "git_blob": "7abacb3580d30def814e07aeb200e20e23ae4d05",
+      "sha256": "9c5aef42c740a3524c0e98c118ac3ff46b9366d511343d0a07c6de3ffa522994"
+    },
+    "0940_1": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0940/VEHICLE_1_obb.csv",
+      "git_blob": "fe1df28cdb1d0fd9a8b115ab0d5a1d90cced6e4b",
+      "sha256": "4e412d2995cb99d53d90f4b849fa381343f13ee410d09af0e4cdc7919bdb8cdf"
+    },
+    "0940_2": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0940/VEHICLE_2_obb.csv",
+      "git_blob": "3b120240882ff928ef4ea6d86fd9a0704471b624",
+      "sha256": "4bcb9170eece0f60646c23f28c6dbc94f5db09a825c9ceca096285cf8bf507d0"
+    },
+    "0944_1": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0944/VEHICLE_1_obb.csv",
+      "git_blob": "3f73c2ae10e6ddffd9c5a37e419e8515719225d1",
+      "sha256": "9f2a4f24bb3b69e0104892c11a3eb6b65fadca3c878105bd2fbe8a4b30bd34e8"
+    },
+    "0944_2": {
+      "url": "https://raw.githubusercontent.com/DerKevinRiehl/trajectory_analysis/aab1d03369acd2516261166cdbeebda621ffb0fd/data_trajectories/4_kalman_filtered/DJI_0944/VEHICLE_2_obb.csv",
+      "git_blob": "2d0e4d090172c8785dc70b2764da9f0c519062d5",
+      "sha256": "86a9be1c24c3b6dae1e23088ea580762171cf8cd83fa6c6cbfb18bd84269fcf6"
+    }
+  },
+  "input_frames": {
+    "0934": 15034,
+    "0939": 15036,
+    "0940": 14342,
+    "0944": 15034
+  },
+  "excluded_by_recording": {
+    "0934": {
+      "80ms": 79,
+      "1000ms": 127
+    },
+    "0939": {
+      "80ms": 85,
+      "1000ms": 133
+    },
+    "0940": {
+      "80ms": 233,
+      "1000ms": 294
+    },
+    "0944": {
+      "80ms": 92,
+      "1000ms": 135
+    }
+  },
+  "recordings": {
+    "0934": {
+      "80ms": {
+        "all": {
+          "ticks": 14955,
+          "held_median_m": 0.47656,
+          "held_p95_m": 0.63056,
+          "projected_median_m": 0.02837,
+          "projected_p95_m": 0.04997
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 3,
+          "held_median_m": 0.69542,
+          "held_p95_m": 0.69694,
+          "projected_median_m": 0.06025,
+          "projected_p95_m": 0.06315
+        }
+      },
+      "1000ms": {
+        "all": {
+          "ticks": 14907,
+          "held_median_m": 5.94323,
+          "held_p95_m": 7.83776,
+          "projected_median_m": 0.8913,
+          "projected_p95_m": 1.52839
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 3,
+          "held_median_m": 8.32139,
+          "held_p95_m": 8.33258,
+          "projected_median_m": 1.81742,
+          "projected_p95_m": 1.84088
+        }
+      }
+    },
+    "0939": {
+      "80ms": {
+        "all": {
+          "ticks": 14951,
+          "held_median_m": 0.39103,
+          "held_p95_m": 0.49279,
+          "projected_median_m": 0.0226,
+          "projected_p95_m": 0.03838
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        }
+      },
+      "1000ms": {
+        "all": {
+          "ticks": 14903,
+          "held_median_m": 4.88262,
+          "held_p95_m": 6.12665,
+          "projected_median_m": 0.69892,
+          "projected_p95_m": 1.11438
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        }
+      }
+    },
+    "0940": {
+      "80ms": {
+        "all": {
+          "ticks": 14109,
+          "held_median_m": 0.439,
+          "held_p95_m": 0.53658,
+          "projected_median_m": 0.02757,
+          "projected_p95_m": 0.04649
+        },
+        "stopped": {
+          "ticks": 308,
+          "held_median_m": 0.01288,
+          "held_p95_m": 0.0358,
+          "projected_median_m": 0.01117,
+          "projected_p95_m": 0.0366
+        },
+        "turning": {
+          "ticks": 147,
+          "held_median_m": 0.38576,
+          "held_p95_m": 0.44671,
+          "projected_median_m": 0.05777,
+          "projected_p95_m": 0.09924
+        }
+      },
+      "1000ms": {
+        "all": {
+          "ticks": 14048,
+          "held_median_m": 5.47722,
+          "held_p95_m": 6.67758,
+          "projected_median_m": 0.86745,
+          "projected_p95_m": 1.43856
+        },
+        "stopped": {
+          "ticks": 302,
+          "held_median_m": 0.14507,
+          "held_p95_m": 0.50423,
+          "projected_median_m": 0.21879,
+          "projected_p95_m": 1.00681
+        },
+        "turning": {
+          "ticks": 146,
+          "held_median_m": 4.87786,
+          "held_p95_m": 5.26029,
+          "projected_median_m": 1.74861,
+          "projected_p95_m": 2.64911
+        }
+      }
+    },
+    "0944": {
+      "80ms": {
+        "all": {
+          "ticks": 14942,
+          "held_median_m": 0.38566,
+          "held_p95_m": 0.5815,
+          "projected_median_m": 0.02189,
+          "projected_p95_m": 0.04377
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 26,
+          "held_median_m": 0.16073,
+          "held_p95_m": 0.31288,
+          "projected_median_m": 0.02345,
+          "projected_p95_m": 0.0526
+        }
+      },
+      "1000ms": {
+        "all": {
+          "ticks": 14899,
+          "held_median_m": 4.80543,
+          "held_p95_m": 7.23749,
+          "projected_median_m": 0.67431,
+          "projected_p95_m": 1.31091
+        },
+        "stopped": {
+          "ticks": 0,
+          "held_median_m": null,
+          "held_p95_m": null,
+          "projected_median_m": null,
+          "projected_p95_m": null
+        },
+        "turning": {
+          "ticks": 26,
+          "held_median_m": 2.0146,
+          "held_p95_m": 3.36115,
+          "projected_median_m": 0.42409,
+          "projected_p95_m": 0.68738
+        }
+      }
+    }
+  },
+  "pooled": {
+    "80ms": {
+      "all": {
+        "ticks": 58957,
+        "held_median_m": 0.42662,
+        "held_p95_m": 0.58595,
+        "projected_median_m": 0.02512,
+        "projected_p95_m": 0.04567
+      },
+      "stopped": {
+        "ticks": 308,
+        "held_median_m": 0.01288,
+        "held_p95_m": 0.0358,
+        "projected_median_m": 0.01117,
+        "projected_p95_m": 0.0366
+      },
+      "turning": {
+        "ticks": 176,
+        "held_median_m": 0.38138,
+        "held_p95_m": 0.45257,
+        "projected_median_m": 0.05642,
+        "projected_p95_m": 0.09777
+      }
+    },
+    "1000ms": {
+      "all": {
+        "ticks": 58757,
+        "held_median_m": 5.32944,
+        "held_p95_m": 7.29348,
+        "projected_median_m": 0.7835,
+        "projected_p95_m": 1.37334
+      },
+      "stopped": {
+        "ticks": 302,
+        "held_median_m": 0.14507,
+        "held_p95_m": 0.50423,
+        "projected_median_m": 0.21879,
+        "projected_p95_m": 1.00681
+      },
+      "turning": {
+        "ticks": 175,
+        "held_median_m": 4.79689,
+        "held_p95_m": 5.31069,
+        "projected_median_m": 1.64433,
+        "projected_p95_m": 2.61632
+      }
+    }
+  }
+}

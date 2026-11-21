@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "synthetic_e2e_groups": 7,
+  "coreml640_operational": true,
+  "coreml960_operational": true,
+  "generated_media_only": true,
+  "natural_video_quality_measured": false,
+  "physical_display_verified": false,
+  "source_sha256": {
+    "native/VideoDemo.swift": "47e751107bb9cedc7ff9c297f18ec916482ac7fe573d82421f6b4c68126f951b",
+    "native_video.py": "b4756e53a49f4650a4b217b701c77bac0a05d2ddcd55bdda5de4e6c71b3db3ae",
+    "tests/e2e_native_video.py": "633c43b0317f6a2f7f13e044efab2f2a4f8e0830c8d4eec55d4855e170b6ce14"
+  },
+  "commands": [
+    [
+      ".venv/bin/python",
+      "-B",
+      "tests/e2e_native_video.py",
+      "--output",
+      "/private/tmp/yolo-native-final-20261117"
+    ]
+  ],
+  "real_runs": [
+    "outputs/native-coreml-smoke2-20261117",
+    "outputs/native-coreml-ui-20261117",
+    "outputs/native-coreml-960-ui-20261117",
+    "outputs/native-coreml-traffic-20261117"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "created": "2026-11-18T04:31:25.189069+00:00",
+ "deadline": "2026-11-18T04:36:25.189129+00:00",
+ "purpose": "fixed generated-traffic systems comparison, independent review GO; no accuracy metric",
+ "gross_seconds": 300,
+ "rss_cap_bytes": 3000000000,
+ "numerical_thread_env": 2,
+ "schedule": [
+  [
+   1,
+   640
+  ],
+  [
+   1,
+   960
+  ],
+  [
+   2,
+   960
+  ],
+  [
+   2,
+   640
+  ]
+ ],
+ "pause_seconds": 15,
+ "protocol_sha256": "25b417e26d6fec264edff73ef110b8d551f9414170005f3f7361c59a782e3202",
+ "identities_sha256": "3fbe43780a9783d5e3e0d27f253e2b4ac37a2b2819c303ddd8bc0ad9c8c10477",
+ "controller_sha256": "eb033210595551457585b51c689fa0be476ba498039a050dc64baa8883dfa838",
+ "supervisor_sha256": "b4756e53a49f4650a4b217b701c77bac0a05d2ddcd55bdda5de4e6c71b3db3ae",
+ "environment_sha256": "8038abafe54efe7ed06f49adb533dd97fe1d2c2b7a684cfd8dec966ae0353297"
+}

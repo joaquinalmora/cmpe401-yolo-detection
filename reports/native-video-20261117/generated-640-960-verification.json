@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "original_tree_hashing_verified": true,
+  "per_run_checks": [
+    {
+      "run": 1,
+      "attained_from_independent_enqueue_timestamp_reconstruction": 116,
+      "max_reconstruction_roundoff_ms": 0.0005416659405454993,
+      "scheduled_missing_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "late_processed_ids": []
+    },
+    {
+      "run": 2,
+      "attained_from_independent_enqueue_timestamp_reconstruction": 111,
+      "max_reconstruction_roundoff_ms": 0.00041666498873382807,
+      "scheduled_missing_ids": [
+        1,
+        2,
+        3
+      ],
+      "late_processed_ids": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        117
+      ]
+    },
+    {
+      "run": 3,
+      "attained_from_independent_enqueue_timestamp_reconstruction": 115,
+      "max_reconstruction_roundoff_ms": 0.00041666498873382807,
+      "scheduled_missing_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "late_processed_ids": [
+        5
+      ]
+    },
+    {
+      "run": 4,
+      "attained_from_independent_enqueue_timestamp_reconstruction": 116,
+      "max_reconstruction_roundoff_ms": 0.0006249902071431279,
+      "scheduled_missing_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "late_processed_ids": []
+    }
+  ],
+  "all_inputs_unchanged": true
+}

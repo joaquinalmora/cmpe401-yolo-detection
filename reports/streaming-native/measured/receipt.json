@@ -1,0 +1,11 @@
+{
+  "mode": "movie",
+  "extra_delay_ms": 0,
+  "frames_presented": 120,
+  "source_fps": 12,
+  "trace_sha256": "b0f4ed721b4f5cd38ab7fb827d12ed4822e39227844e9f718840d4ea87527154",
+  "video_sha256": "466b1ba9ddb5a1661c0b91da0f4ee1be17893f6c660c3d033dfc362423958978",
+  "swift_sha256": "aaf6e27f3a6920a3e5070242340ac5640b7a61fa59bb57725577a8cb8d282059",
+  "fresh_inference": false,
+  "movie_sha256": "53f8f019427b72e759520486ef17339e302a939e75f5f2da2d28ca9bbe04ecc0"
+}

@@ -2,6 +2,20 @@
 
 For continuation and execution boundaries, start with [the course handoff](../HANDOFF.md). This README summarizes results and use; [the checklist](docs/submission-checklist.md) tracks deliverables.
 
+## Native video demo
+
+[![Held versus projected detections on an advancing video frame](reports/streaming-native/poster.png)](reports/streaming-native/plus-one-second/comparison.mp4)
+
+The native Mac comparison shows how far a vehicle moves between inference and display. Both panes follow the video clock. One holds the last available detection, and the other projects it forward from earlier boxes. On a generated traffic scene under measured Core ML draw delays, road localization rose from 0.815 to 0.843 over 934 eligible instances. Adding a deliberate second of lag made the difference visible: held boxes matched zero moving vehicles, projected boxes matched 730. [Measured-delay movie](reports/streaming-native/measured/comparison.mp4) · [Stress-test movie, native launch and verification](reports/streaming-native/README.md)
+
+A separate control used real drone-derived vehicle trajectories with known identities. At a one-second delay, median center error on the primary tracks fell from 3.617 to 0.437 m. But projection overshot cars slowing to a stop in the supplemental sample, raising median error from 0.145 to 0.219 m. [Real-motion evaluation and limits](reports/streaming-native/README.md#does-the-motion-assumption-hold-on-real-driving)
+
+[Run the native Mac player](docs/native-video-demo.md) with generated fixture video or the frozen 640 Core ML export. It overlays source-aligned detections and records startup, processing rate, dropped frames and per-frame draw age. The generated fixture supplies known synthetic predictions and a reproducible canvas capture. The timing definitions and current verification limits are in the guide.
+
+[Watch the ten-second prediction replay](reports/native-video-20261117/traffic-prediction-replay.mp4). It replays actual recorded 640 Core ML predictions over a generated traffic scene. Frames skipped during processing have no overlay. The replay is an offline presentation artifact.
+
+[![Recorded predictions over generated traffic](reports/native-video-20261117/traffic-replay-poster.png)](reports/native-video-20261117/traffic-prediction-replay.mp4)
+
 **October 27 edge deployment study:** the frozen 640/320 weights were measured unchanged across PyTorch, ONNX Runtime and Core ML on an Apple M4 ([results](reports/edge-deployment-20261027/summary.md), [protocol](docs/edge-deployment-study-20261027.md)).
 - ONNX FP32 conversion is faithful: raw outputs agree to 0.0009 px, and it is 19% faster at equal 2-thread CPU.
 - Core ML FP16 on the Neural Engine cuts 640 latency from 44.1 to 10.1 ms while keeping 99.1% of validation mAP50-95. That is faster than the 320 model in PyTorch, at 2.6× its accuracy.

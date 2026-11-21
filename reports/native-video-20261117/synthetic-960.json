@@ -1,0 +1,575 @@
+{
+  "appkit_draw_timing_verified" : false,
+  "confidence" : 0.25,
+  "decode_fps" : 12,
+  "decoded_frames" : 12,
+  "display_timing_verified" : false,
+  "dropped_before_inference" : 0,
+  "elapsed_seconds" : 0.1977527499984717,
+  "first_detections" : [
+    {
+      "box" : [
+        80,
+        45,
+        240,
+        135
+      ],
+      "class_id" : 3,
+      "confidence" : 0.90000000000000002
+    },
+    {
+      "box" : [
+        80,
+        45,
+        240,
+        135
+      ],
+      "class_id" : 4,
+      "confidence" : 0.69999999999999996
+    },
+    {
+      "box" : [
+        0,
+        45,
+        40,
+        135
+      ],
+      "class_id" : 6,
+      "confidence" : 0.59999999999999998
+    }
+  ],
+  "fixture_delay_ms" : 0,
+  "frame_results" : [
+    {
+      "decoded_at_elapsed_seconds" : 0.12360570832970552,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 1,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.068291657953523099,
+      "source_timestamp_seconds" : 0
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12421091666328721,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 2,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.015041659935377538,
+      "source_timestamp_seconds" : 0.083333333333333329
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12436929166142363,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 3,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.01375000283587724,
+      "source_timestamp_seconds" : 0.16666666666666666
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12449616666708607,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 4,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011916665243916214,
+      "source_timestamp_seconds" : 0.25
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12463400000706315,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 5,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011625001206994057,
+      "source_timestamp_seconds" : 0.33333333333333331
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12477062499965541,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 6,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011500000255182385,
+      "source_timestamp_seconds" : 0.41666666666666669
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12491500000760425,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 7,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011124997399747372,
+      "source_timestamp_seconds" : 0.5
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12503145833034068,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 8,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011083320714533329,
+      "source_timestamp_seconds" : 0.58333333333333337
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12518320833623875,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 9,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.01704166061244905,
+      "source_timestamp_seconds" : 0.66666666666666663
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12532858333725017,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 10,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.012583332136273384,
+      "source_timestamp_seconds" : 0.75
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12544766666542273,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 11,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.011124997399747372,
+      "source_timestamp_seconds" : 0.83333333333333337
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.12557154166279361,
+      "detections" : [
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 3,
+          "confidence" : 0.90000000000000002
+        },
+        {
+          "box" : [
+            80,
+            45,
+            240,
+            135
+          ],
+          "class_id" : 4,
+          "confidence" : 0.69999999999999996
+        },
+        {
+          "box" : [
+            0,
+            45,
+            40,
+            135
+          ],
+          "class_id" : 6,
+          "confidence" : 0.59999999999999998
+        }
+      ],
+      "enqueue_to_draw_ms" : null,
+      "frame_id" : 12,
+      "playback_timestamp_to_draw_ms" : null,
+      "prediction_ms" : 0.010666655725799501,
+      "source_timestamp_seconds" : 0.91666666666666663
+    }
+  ],
+  "frame_to_overlay_ms" : [
+
+  ],
+  "frame_to_overlay_p95_ms" : null,
+  "inference_frames_per_second" : 60.681836283403086,
+  "inference_ms" : [
+    0.068291657953523099,
+    0.015041659935377538,
+    0.01375000283587724,
+    0.011916665243916214,
+    0.011625001206994057,
+    0.011500000255182385,
+    0.011124997399747372,
+    0.011083320714533329,
+    0.01704166061244905,
+    0.012583332136273384,
+    0.011124997399747372,
+    0.010666655725799501
+  ],
+  "inferred_frame_ids" : [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "inferred_frames" : 12,
+  "max_detections" : 300,
+  "model" : null,
+  "model_input_size" : 960,
+  "nms_iou" : 0.69999999999999996,
+  "playback_timestamp_to_draw_ms" : [
+
+  ],
+  "playback_timestamp_to_draw_p95_ms" : null,
+  "prediction_mode" : "synthetic_fixture",
+  "raw_anchor_count" : 18900,
+  "rendered_frames" : 0,
+  "source_seconds_limit" : 2,
+  "start_to_first_detection_seconds" : 0.12410245832870714,
+  "start_to_first_prediction_seconds" : 0.124083166665514,
+  "status" : "complete",
+  "timing_definition" : "Host monotonic time from decoded frame becoming eligible for playback to synchronous AppKit draw completion; includes pending-slot wait, excludes decoder prefetch and physical display scanout.",
+  "video" : "\/private\/tmp\/yolo-native-final-20261117\/fixture.mp4"
+}

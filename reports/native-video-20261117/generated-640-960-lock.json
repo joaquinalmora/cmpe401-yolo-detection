@@ -1,0 +1,50 @@
+{
+ "protocol_sha256": "25b417e26d6fec264edff73ef110b8d551f9414170005f3f7361c59a782e3202",
+ "identities_sha256": "3fbe43780a9783d5e3e0d27f253e2b4ac37a2b2819c303ddd8bc0ad9c8c10477",
+ "rows": [
+  {
+   "block": 1,
+   "resolution": 640,
+   "status": "complete",
+   "directory": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-systems-1-1-640-20261117",
+   "started": "2026-11-18T04:31:25.270505+00:00",
+   "returncode": 0,
+   "receipt_sha256": "89a191e1aaf873db961d15b724d8c888d6aa7c4d52976c5c2e6f045be1a7a647",
+   "playback_sha256": "b0f4ed721b4f5cd38ab7fb827d12ed4822e39227844e9f718840d4ea87527154",
+   "pause_seconds": 15.010074541991344
+  },
+  {
+   "block": 1,
+   "resolution": 960,
+   "status": "complete",
+   "directory": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-systems-2-1-960-20261117",
+   "started": "2026-11-18T04:31:55.070317+00:00",
+   "returncode": 0,
+   "receipt_sha256": "cb2ad990fcaaca1e4d004299da3ba2ae1ff4c9a7a25492d35a932533a4b452e7",
+   "playback_sha256": "d0f3dc921a041cd1b8a4ed2787c10a0718bfc5fa1dc8107af55b67c9508121e0",
+   "pause_seconds": 15.010030292003648
+  },
+  {
+   "block": 2,
+   "resolution": 960,
+   "status": "complete",
+   "directory": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-systems-3-2-960-20261117",
+   "started": "2026-11-18T04:32:24.432177+00:00",
+   "returncode": 0,
+   "receipt_sha256": "ddba5648a4938cb800f458be2140a081a44aa64cd4d83d3a9ef451e88595c17c",
+   "playback_sha256": "dec5f383ffb854e81a403898d19a5f926d1af9d8e4bc13fe73979334a90032f4",
+   "pause_seconds": 15.010043875008705
+  },
+  {
+   "block": 2,
+   "resolution": 640,
+   "status": "complete",
+   "directory": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-systems-4-2-640-20261117",
+   "started": "2026-11-18T04:32:54.027648+00:00",
+   "returncode": 0,
+   "receipt_sha256": "7d0a39acbb8f2cc4dbf8195cac745d951e898683d12205959673ac3d8cd1f844",
+   "playback_sha256": "5319e4d867979b267307f02d595f5b37a816cf050a1ae16c81d62b2f8c6b394c"
+  }
+ ],
+ "status": "complete"
+}

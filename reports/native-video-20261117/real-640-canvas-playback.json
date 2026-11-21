@@ -1,0 +1,71 @@
+{
+  "appkit_draw_timing_verified" : true,
+  "confidence" : 0.25,
+  "decode_fps" : 12,
+  "decoded_frames" : 12,
+  "display_timing_verified" : false,
+  "dropped_before_inference" : 3,
+  "elapsed_seconds" : 0.94981233333237469,
+  "first_detections" : [
+
+  ],
+  "fixture_delay_ms" : 0,
+  "frame_to_overlay_ms" : [
+    33.889333324623294,
+    44.86729166819714,
+    31.548708328045905,
+    32.284083325066604,
+    32.595875003607944,
+    32.49824998783879,
+    32.334708332200535,
+    32.108416678966023,
+    32.249625000986271
+  ],
+  "frame_to_overlay_p95_ms" : 44.86729166819714,
+  "inference_frames_per_second" : 9.4755560484500094,
+  "inference_ms" : [
+    32.724374992540106,
+    30.85504166665487,
+    31.226208346197382,
+    31.928833326674066,
+    32.236333325272426,
+    32.150416664080694,
+    32.030166665208526,
+    31.811708337045275,
+    32.083708327263594
+  ],
+  "inferred_frame_ids" : [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "inferred_frames" : 9,
+  "max_detections" : 300,
+  "model" : "\/Users\/joaquinalmora\/code\/ubc\/cmpe401\/yolo-detection\/outputs\/native-coreml-smoke2-20261117\/compiled\/model.mlmodelc",
+  "nms_iou" : 0.69999999999999996,
+  "playback_timestamp_to_draw_ms" : [
+    97.636958336806856,
+    45.34191666850046,
+    32.045083329042711,
+    32.776124993688427,
+    33.110083337911988,
+    33.003416659388108,
+    32.866208333871327,
+    32.577250002456481,
+    33.073958334474241
+  ],
+  "playback_timestamp_to_draw_p95_ms" : 97.636958336806856,
+  "prediction_mode" : "coreml_cpu_and_neural_engine",
+  "rendered_frames" : 9,
+  "source_seconds_limit" : 2,
+  "start_to_first_detection_seconds" : null,
+  "status" : "complete",
+  "timing_definition" : "Host monotonic time from decoded frame becoming eligible for playback to synchronous AppKit draw completion; includes pending-slot wait, excludes decoder prefetch and physical display scanout.",
+  "video" : "\/private\/tmp\/yolo-native-960-red-20261117\/fixture.mp4"
+}

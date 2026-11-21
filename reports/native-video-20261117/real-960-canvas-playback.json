@@ -1,0 +1,175 @@
+{
+  "appkit_draw_timing_verified" : true,
+  "confidence" : 0.25,
+  "decode_fps" : 12,
+  "decoded_frames" : 12,
+  "display_timing_verified" : false,
+  "dropped_before_inference" : 3,
+  "elapsed_seconds" : 0.99278770833916496,
+  "first_detections" : [
+
+  ],
+  "fixture_delay_ms" : 0,
+  "frame_results" : [
+    {
+      "decoded_at_elapsed_seconds" : 0.32338216666539665,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 78.412000002572313,
+      "frame_id" : 4,
+      "playback_timestamp_to_draw_ms" : 151.79466667177621,
+      "prediction_ms" : 77.207624999573454,
+      "source_timestamp_seconds" : 0.25
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.34143137499631848,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 129.47108333173674,
+      "frame_id" : 5,
+      "playback_timestamp_to_draw_ms" : 137.56933333449223,
+      "prediction_ms" : 68.881666666129604,
+      "source_timestamp_seconds" : 0.33333333333333331
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.42478800000390038,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 115.35224999533966,
+      "frame_id" : 6,
+      "playback_timestamp_to_draw_ms" : 123.47383333447698,
+      "prediction_ms" : 69.054249994223937,
+      "source_timestamp_seconds" : 0.41666666666666669
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.50578804167162161,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 103.54549999465235,
+      "frame_id" : 7,
+      "playback_timestamp_to_draw_ms" : 109.33366666722577,
+      "prediction_ms" : 69.019416667288169,
+      "source_timestamp_seconds" : 0.5
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.58912041666917503,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 88.981041670194827,
+      "frame_id" : 8,
+      "playback_timestamp_to_draw_ms" : 94.768375007940108,
+      "prediction_ms" : 68.640000012237579,
+      "source_timestamp_seconds" : 0.58333333333333337
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.6724370000010822,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 74.496874993201345,
+      "frame_id" : 9,
+      "playback_timestamp_to_draw_ms" : 80.267333328568725,
+      "prediction_ms" : 68.643916660221294,
+      "source_timestamp_seconds" : 0.66666666666666663
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.75821129167161416,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 69.265791666111909,
+      "frame_id" : 10,
+      "playback_timestamp_to_draw_ms" : 77.477166661992669,
+      "prediction_ms" : 68.951249995734543,
+      "source_timestamp_seconds" : 0.75
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.83912445833266247,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 69.314624997787178,
+      "frame_id" : 11,
+      "playback_timestamp_to_draw_ms" : 75.105874998068089,
+      "prediction_ms" : 68.988874991191551,
+      "source_timestamp_seconds" : 0.83333333333333337
+    },
+    {
+      "decoded_at_elapsed_seconds" : 0.92449579166714102,
+      "detections" : [
+
+      ],
+      "enqueue_to_draw_ms" : 68.250416661612689,
+      "frame_id" : 12,
+      "playback_timestamp_to_draw_ms" : 76.079791663990704,
+      "prediction_ms" : 68.058125005336478,
+      "source_timestamp_seconds" : 0.91666666666666663
+    }
+  ],
+  "frame_to_overlay_ms" : [
+    78.412000002572313,
+    129.47108333173674,
+    115.35224999533966,
+    103.54549999465235,
+    88.981041670194827,
+    74.496874993201345,
+    69.265791666111909,
+    69.314624997787178,
+    68.250416661612689
+  ],
+  "frame_to_overlay_p95_ms" : 129.47108333173674,
+  "inference_frames_per_second" : 9.0653821803012686,
+  "inference_ms" : [
+    77.207624999573454,
+    68.881666666129604,
+    69.054249994223937,
+    69.019416667288169,
+    68.640000012237579,
+    68.643916660221294,
+    68.951249995734543,
+    68.988874991191551,
+    68.058125005336478
+  ],
+  "inferred_frame_ids" : [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "inferred_frames" : 9,
+  "max_detections" : 300,
+  "model" : "\/Users\/joaquinalmora\/code\/ubc\/cmpe401\/yolo-detection\/outputs\/native-coreml-960-ui-20261117\/compiled\/model.mlmodelc",
+  "model_input_size" : 960,
+  "nms_iou" : 0.69999999999999996,
+  "playback_timestamp_to_draw_ms" : [
+    151.79466667177621,
+    137.56933333449223,
+    123.47383333447698,
+    109.33366666722577,
+    94.768375007940108,
+    80.267333328568725,
+    77.477166661992669,
+    75.105874998068089,
+    76.079791663990704
+  ],
+  "playback_timestamp_to_draw_p95_ms" : 151.79466667177621,
+  "prediction_mode" : "coreml_cpu_and_neural_engine",
+  "raw_anchor_count" : 18900,
+  "rendered_frames" : 9,
+  "source_seconds_limit" : 2,
+  "start_to_first_detection_seconds" : null,
+  "start_to_first_prediction_seconds" : 0.40078954167256597,
+  "status" : "complete",
+  "timing_definition" : "Host monotonic time from decoded frame becoming eligible for playback to synchronous AppKit draw completion; includes pending-slot wait, excludes decoder prefetch and physical display scanout.",
+  "video" : "\/private\/tmp\/yolo-native-final-20261117\/fixture.mp4"
+}

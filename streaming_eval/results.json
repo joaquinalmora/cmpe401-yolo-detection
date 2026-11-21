@@ -1,0 +1,462 @@
+{
+  "fps": 12,
+  "ticks": 120,
+  "provenance": {
+    "generator_sha256": "3c27fad12bed944508bb53100ee6d97ebc26945cc00e7fba1425411715ffb77c",
+    "clip_sha256": "466b1ba9ddb5a1661c0b91da0f4ee1be17893f6c660c3d033dfc362423958978"
+  },
+  "runs": [
+    {
+      "trace": "systems-run-1-playback.json",
+      "trace_sha256": "b0f4ed721b4f5cd38ab7fb827d12ed4822e39227844e9f718840d4ea87527154",
+      "input_size": 640,
+      "inferred_frames": 116,
+      "modes": {
+        "source_pts": {
+          "blank_ticks": 4,
+          "median_held_age_ms": 0.0,
+          "p95_held_age_ms": 0.0,
+          "regions": {
+            "road": {
+              "tp": 895,
+              "fp": 100,
+              "fn": 39,
+              "f1": 0.927942,
+              "iou_per_truth": 0.856705
+            },
+            "parking": {
+              "tp": 812,
+              "fp": 0,
+              "fn": 28,
+              "f1": 0.983051,
+              "iou_per_truth": 0.841685
+            }
+          }
+        },
+        "measured_draw": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 98,
+              "fn": 48,
+              "f1": 0.923879,
+              "iou_per_truth": 0.814837
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.834418
+            }
+          }
+        },
+        "draw_plus_1s": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 0,
+              "fp": 862,
+              "fn": 934,
+              "f1": 0.0,
+              "iou_per_truth": 0.0
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.747257
+            }
+          }
+        },
+        "measured_draw_projected": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 97,
+              "fn": 48,
+              "f1": 0.924361,
+              "iou_per_truth": 0.843362
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.834417
+            }
+          }
+        },
+        "draw_plus_1s_projected": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 730,
+              "fp": 122,
+              "fn": 204,
+              "f1": 0.817469,
+              "iou_per_truth": 0.651507
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.747297
+            }
+          }
+        }
+      }
+    },
+    {
+      "trace": "systems-run-2-playback.json",
+      "trace_sha256": "d0f3dc921a041cd1b8a4ed2787c10a0718bfc5fa1dc8107af55b67c9508121e0",
+      "input_size": 960,
+      "inferred_frames": 117,
+      "modes": {
+        "source_pts": {
+          "blank_ticks": 3,
+          "median_held_age_ms": 0.0,
+          "p95_held_age_ms": 0.0,
+          "regions": {
+            "road": {
+              "tp": 904,
+              "fp": 196,
+              "fn": 30,
+              "f1": 0.888889,
+              "iou_per_truth": 0.897745
+            },
+            "parking": {
+              "tp": 819,
+              "fp": 0,
+              "fn": 21,
+              "f1": 0.987342,
+              "iou_per_truth": 0.898619
+            }
+          }
+        },
+        "measured_draw": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 192,
+              "fn": 48,
+              "f1": 0.880716,
+              "iou_per_truth": 0.817013
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.883255
+            }
+          }
+        },
+        "draw_plus_1s": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 0,
+              "fp": 949,
+              "fn": 934,
+              "f1": 0.0,
+              "iou_per_truth": 0.0
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.790996
+            }
+          }
+        },
+        "measured_draw_projected": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 192,
+              "fn": 48,
+              "f1": 0.880716,
+              "iou_per_truth": 0.871869
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.883259
+            }
+          }
+        },
+        "draw_plus_1s_projected": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 732,
+              "fp": 214,
+              "fn": 202,
+              "f1": 0.778723,
+              "iou_per_truth": 0.691928
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.791084
+            }
+          }
+        }
+      }
+    },
+    {
+      "trace": "systems-run-3-playback.json",
+      "trace_sha256": "dec5f383ffb854e81a403898d19a5f926d1af9d8e4bc13fe73979334a90032f4",
+      "input_size": 960,
+      "inferred_frames": 116,
+      "modes": {
+        "source_pts": {
+          "blank_ticks": 4,
+          "median_held_age_ms": 0.0,
+          "p95_held_age_ms": 0.0,
+          "regions": {
+            "road": {
+              "tp": 895,
+              "fp": 194,
+              "fn": 39,
+              "f1": 0.884825,
+              "iou_per_truth": 0.888807
+            },
+            "parking": {
+              "tp": 812,
+              "fp": 0,
+              "fn": 28,
+              "f1": 0.983051,
+              "iou_per_truth": 0.890936
+            }
+          }
+        },
+        "measured_draw": {
+          "blank_ticks": 6,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 877,
+              "fp": 190,
+              "fn": 57,
+              "f1": 0.876562,
+              "iou_per_truth": 0.812992
+            },
+            "parking": {
+              "tp": 798,
+              "fp": 0,
+              "fn": 42,
+              "f1": 0.974359,
+              "iou_per_truth": 0.875565
+            }
+          }
+        },
+        "draw_plus_1s": {
+          "blank_ticks": 18,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 0,
+              "fp": 938,
+              "fn": 934,
+              "f1": 0.0,
+              "iou_per_truth": 0.0
+            },
+            "parking": {
+              "tp": 714,
+              "fp": 0,
+              "fn": 126,
+              "f1": 0.918919,
+              "iou_per_truth": 0.783305
+            }
+          }
+        },
+        "measured_draw_projected": {
+          "blank_ticks": 6,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 877,
+              "fp": 190,
+              "fn": 57,
+              "f1": 0.876562,
+              "iou_per_truth": 0.866232
+            },
+            "parking": {
+              "tp": 798,
+              "fp": 0,
+              "fn": 42,
+              "f1": 0.974359,
+              "iou_per_truth": 0.875567
+            }
+          }
+        },
+        "draw_plus_1s_projected": {
+          "blank_ticks": 18,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 732,
+              "fp": 203,
+              "fn": 202,
+              "f1": 0.783307,
+              "iou_per_truth": 0.691488
+            },
+            "parking": {
+              "tp": 714,
+              "fp": 0,
+              "fn": 126,
+              "f1": 0.918919,
+              "iou_per_truth": 0.783362
+            }
+          }
+        }
+      }
+    },
+    {
+      "trace": "systems-run-4-playback.json",
+      "trace_sha256": "5319e4d867979b267307f02d595f5b37a816cf050a1ae16c81d62b2f8c6b394c",
+      "input_size": 640,
+      "inferred_frames": 116,
+      "modes": {
+        "source_pts": {
+          "blank_ticks": 4,
+          "median_held_age_ms": 0.0,
+          "p95_held_age_ms": 0.0,
+          "regions": {
+            "road": {
+              "tp": 895,
+              "fp": 100,
+              "fn": 39,
+              "f1": 0.927942,
+              "iou_per_truth": 0.856705
+            },
+            "parking": {
+              "tp": 812,
+              "fp": 0,
+              "fn": 28,
+              "f1": 0.983051,
+              "iou_per_truth": 0.841685
+            }
+          }
+        },
+        "measured_draw": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 98,
+              "fn": 48,
+              "f1": 0.923879,
+              "iou_per_truth": 0.814837
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.834418
+            }
+          }
+        },
+        "draw_plus_1s": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 0,
+              "fp": 862,
+              "fn": 934,
+              "f1": 0.0,
+              "iou_per_truth": 0.0
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.747257
+            }
+          }
+        },
+        "measured_draw_projected": {
+          "blank_ticks": 5,
+          "median_held_age_ms": 83.333,
+          "p95_held_age_ms": 83.333,
+          "regions": {
+            "road": {
+              "tp": 886,
+              "fp": 97,
+              "fn": 48,
+              "f1": 0.924361,
+              "iou_per_truth": 0.843362
+            },
+            "parking": {
+              "tp": 805,
+              "fp": 0,
+              "fn": 35,
+              "f1": 0.978723,
+              "iou_per_truth": 0.834417
+            }
+          }
+        },
+        "draw_plus_1s_projected": {
+          "blank_ticks": 17,
+          "median_held_age_ms": 1083.333,
+          "p95_held_age_ms": 1083.333,
+          "regions": {
+            "road": {
+              "tp": 730,
+              "fp": 122,
+              "fn": 204,
+              "f1": 0.817469,
+              "iou_per_truth": 0.651507
+            },
+            "parking": {
+              "tp": 721,
+              "fp": 0,
+              "fn": 119,
+              "f1": 0.923767,
+              "iou_per_truth": 0.747297
+            }
+          }
+        }
+      }
+    }
+  ]
+}

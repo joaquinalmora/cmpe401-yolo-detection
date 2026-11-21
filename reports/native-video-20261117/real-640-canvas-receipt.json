@@ -1,0 +1,103 @@
+{
+ "compile": {
+  "status": "complete",
+  "peak_rss_bytes": 406028288,
+  "returncode": 0,
+  "processes": [
+   {
+    "pid": 12920,
+    "create_time": 1794975676.618372
+   },
+   {
+    "pid": 12923,
+    "create_time": 1794975676.668542
+   },
+   {
+    "pid": 12924,
+    "create_time": 1794975677.127247
+   },
+   {
+    "pid": 12925,
+    "create_time": 1794975677.556831
+   },
+   {
+    "pid": 12926,
+    "create_time": 1794975677.55925
+   },
+   {
+    "pid": 12927,
+    "create_time": 1794975678.059855
+   },
+   {
+    "pid": 12933,
+    "create_time": 1794975680.569773
+   },
+   {
+    "pid": 12934,
+    "create_time": 1794975680.576409
+   }
+  ]
+ },
+ "activation": {
+  "created": "2026-11-18T04:21:16.603535+00:00",
+  "purpose": "generated/demo operation only; no quality scoring",
+  "video": {
+   "path": "/private/tmp/yolo-native-960-red-20261117/fixture.mp4",
+   "sha256": "ea87a77cac33d2eed9fa448c13327a9eb171f85232abee8e24fe8ccba5b1632f"
+  },
+  "model": {
+   "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-smoke2-20261117/compiled/model.mlmodelc",
+   "sha256": "7968375856859e5d95013da137e6b427d1d009d5da8acec0502c284f6d8dd6df"
+  },
+  "source_sha256": "bd7cf5ef91842a5f61057cefb30a3f267035c61de26ae27c767040cb4f29c8df",
+  "launcher_sha256": "b4756e53a49f4650a4b217b701c77bac0a05d2ddcd55bdda5de4e6c71b3db3ae",
+  "seconds": 2.0,
+  "fps": 12.0,
+  "confidence": 0.25,
+  "deadline": "2026-11-18T04:24:16.557258+00:00",
+  "gross_seconds": 180,
+  "rss_cap_bytes": 3000000000,
+  "numerical_threads": 2,
+  "model_mode": "coreml_cpu_and_neural_engine"
+ },
+ "status": "complete",
+ "run": {
+  "status": "complete",
+  "peak_rss_bytes": 162316288,
+  "returncode": 0,
+  "processes": [
+   {
+    "pid": 12935,
+    "create_time": 1794975680.761479
+   },
+   {
+    "pid": 12937,
+    "create_time": 1794975680.973094
+   },
+   {
+    "pid": 12938,
+    "create_time": 1794975681.069719
+   }
+  ]
+ },
+ "command": [
+  "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-ui-20261117/yolo-video",
+  "--video",
+  "/private/tmp/yolo-native-960-red-20261117/fixture.mp4",
+  "--report",
+  "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-ui-20261117/playback.json",
+  "--seconds",
+  "2.0",
+  "--fps",
+  "12.0",
+  "--confidence",
+  "0.25",
+  "--model",
+  "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-smoke2-20261117/compiled/model.mlmodelc",
+  "--capture",
+  "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/native-coreml-ui-20261117/canvas.png"
+ ],
+ "peak_rss_bytes": 406028288,
+ "elapsed_seconds": 5.242115250002826,
+ "inputs_unchanged": true
+}

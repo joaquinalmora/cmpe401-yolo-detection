@@ -1,0 +1,16 @@
+{
+  "captured_after_execution": "2026-11-18T04:33:47.936518+00:00",
+  "command": [
+    "system_profiler",
+    "SPHardwareDataType",
+    "-json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "hardware": {
+    "chip_type": "Apple M4",
+    "machine_model": "Mac16,1",
+    "physical_memory": "16 GB",
+    "number_processors": "proc 10:0:4:6"
+  }
+}

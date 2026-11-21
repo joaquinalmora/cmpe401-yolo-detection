@@ -1,5 +1,7 @@
 # YOLO assignment readiness
 
+In the shared course workspace, use the [submission to-do](../../HANDOFF.md#submission-to-do) for open actions, owners and deadlines. This checklist records the evidence for this project.
+
 The September 25 brief requires baseline training, fitting analysis, at least one controlled experiment, a theory-grounded improvement cycle and GitHub reproducibility. Lecture recap page 12 requires source, trained models **or reproduction instructions**, experimental results and a comprehensive README. The two instructor-defined projects are required, 30% combined, due December 13; a separate paper/video was not found for these projects.
 
 | Requirement | Local evidence | State |
@@ -23,7 +25,7 @@ Local artifact links under `outputs/` are evidence on this machine, not uploaded
 Remaining human actions:
 
 - [ ] Review scientific claims, authorship/reflection, cited data/source attribution and the disclosed final export/cap deviation.
-- [ ] Choose repository destination/visibility, review the file list, then authorize commit/publication if desired.
+- [ ] Review the files for grading, package the selected local changes in the course repository and verify grader access.
 - [ ] Follow the course's GitHub/Canvas submission workflow by December 13 and verify the submitted links.
 
 No additional multi-hour experiment is required for the completed controlled cycle. Further seeds, longer runs or alternative architectures are optional development extensions; exposed final results must not drive retuning.

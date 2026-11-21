@@ -1,0 +1,39 @@
+{
+  "appkit_draw_timing_verified" : false,
+  "confidence" : 0.25,
+  "decode_fps" : 1,
+  "decoded_frames" : 1,
+  "display_timing_verified" : false,
+  "dropped_before_inference" : 0,
+  "elapsed_seconds" : 0.37152670833165757,
+  "first_detections" : [
+
+  ],
+  "fixture_delay_ms" : 0,
+  "frame_to_overlay_ms" : [
+
+  ],
+  "frame_to_overlay_p95_ms" : null,
+  "inference_frames_per_second" : 2.6915965328320666,
+  "inference_ms" : [
+    40.033375000348315
+  ],
+  "inferred_frame_ids" : [
+    1
+  ],
+  "inferred_frames" : 1,
+  "max_detections" : 300,
+  "model" : "\/Users\/joaquinalmora\/code\/ubc\/cmpe401\/yolo-detection\/outputs\/native-coreml-smoke2-20261117\/compiled\/model.mlmodelc",
+  "nms_iou" : 0.69999999999999996,
+  "playback_timestamp_to_draw_ms" : [
+
+  ],
+  "playback_timestamp_to_draw_p95_ms" : null,
+  "prediction_mode" : "coreml_cpu_and_neural_engine",
+  "rendered_frames" : 0,
+  "source_seconds_limit" : 2,
+  "start_to_first_detection_seconds" : null,
+  "status" : "complete",
+  "timing_definition" : "Host monotonic time from decoded frame becoming eligible for playback to synchronous AppKit draw completion; includes pending-slot wait, excludes decoder prefetch and physical display scanout.",
+  "video" : "\/private\/tmp\/yolo-native-slow-green-20261117\/fixture.mp4"
+}

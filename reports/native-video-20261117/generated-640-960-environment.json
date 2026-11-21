@@ -1,0 +1,66 @@
+{
+ "os": {
+  "command": [
+   "sw_vers"
+  ],
+  "returncode": 0,
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "stderr": ""
+ },
+ "hardware": {
+  "command": [
+   "sysctl",
+   "-n",
+   "hw.model",
+   "machdep.cpu.brand_string",
+   "hw.memsize"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted"
+ },
+ "power_source": {
+  "command": [
+   "pmset",
+   "-g",
+   "batt"
+  ],
+  "returncode": 0,
+  "stdout": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=24772707)\t100%; charged; 0:00 remaining present: true",
+  "stderr": ""
+ },
+ "compute_units": "cpuAndNeuralEngine; Core ML-managed worker threads",
+ "numerical_threads_env": 2,
+ "ffmpeg_version": {
+  "command": [
+   "ffmpeg",
+   "-version"
+  ],
+  "returncode": 0,
+  "stdout": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "stderr": ""
+ },
+ "swift_version": {
+  "command": [
+   "swiftc",
+   "--version"
+  ],
+  "returncode": 0,
+  "stdout": "Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)\nTarget: arm64-apple-macosx27.2.0",
+  "stderr": "swift-driver version: 1.168.6"
+ },
+ "host_platform": "macOS-27.2.1-arm64-arm-64bit",
+ "low_power_mode": {
+  "command": [
+   "pmset",
+   "-g",
+   "custom"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "lines": [
+   "AC Power:",
+   "lowpowermode         0"
+  ]
+ }
+}
