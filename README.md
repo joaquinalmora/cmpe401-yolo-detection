@@ -1,6 +1,15 @@
 # CMPE 401 — YOLO detection
 
-For continuation and execution boundaries, start with [the course handoff](../HANDOFF.md). This README summarizes results and use; [the checklist](docs/submission-checklist.md) tracks deliverables.
+Small-object drone detection (VisDrone) with YOLO11, taken from laptop training through on-device deployment.
+
+## At a glance
+
+- **4.4× faster on the Apple Neural Engine.** The same weights exported to Core ML FP16 run at 10.1 ms per image instead of 44.1 ms in PyTorch, keeping 99.1% of validation mAP50–95. The ONNX export matches PyTorch to 0.0009 px.
+- **A native Mac video player** draws detections at presentation time and measures dropped frames and draw delay. At 12 fps, the 640 model met the frame deadline on 116 of 120 frames.
+- **Streaming evaluation.** Projecting boxes forward along each object's motion turned zero matched moving vehicles into 730 under one second of lag. On real drone trajectories it cut median error from 3.6 m to 0.4 m. Its failure on cars braking to a stop is documented.
+- **Controlled experiments:** input resolution (640 vs 320: 0.149 vs 0.057 validation mAP50–95), a 40-epoch horizon study, tiling and adaptive resolution. The single test-dev assessment is closed.
+
+For continuation and execution boundaries, start with [the course handoff](../HANDOFF.md). [The checklist](docs/submission-checklist.md) tracks deliverables.
 
 ## Native video demo
 
