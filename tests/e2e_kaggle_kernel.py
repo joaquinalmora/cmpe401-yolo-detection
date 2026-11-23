@@ -28,15 +28,16 @@ def kernel(built, out, *expect):
 def run(output):
     output.mkdir(parents=True, exist_ok=False)
     built = output / 'build'
-    subprocess.run([sys.executable, '-B', str(ROOT / 'kaggle/build.py'), '--username', 'e2e-user', '--out', str(built)],
-                   check=True, capture_output=True)
+    subprocess.run([sys.executable, '-B', str(ROOT / 'kaggle/build.py'), '--username', 'e2e-user', '--out', str(built),
+                    '--model', 'yolo26s.pt', '--imgsz', '960', '--slug', 'e2e-arm'], check=True, capture_output=True)
     meta = json.loads((built / 'kernel-metadata.json').read_text())
-    assert meta['is_private'] and meta['enable_gpu'] and meta['enable_internet'] and meta['id'].startswith('e2e-user/')
+    assert meta['is_private'] and meta['enable_gpu'] and meta['enable_internet'] and meta['id'] == 'e2e-user/cmpe401-e2e-arm'
 
     spec = importlib.util.spec_from_file_location('built_kernel', built / 'kernel.py')
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     assert module.PREPARE_SOURCE == (ROOT / 'prepare_data.py').read_text()
+    assert module.CANDIDATE['imgsz'] == 960 and module.WEIGHTS == 'yolo26s.pt' and 'yolo26s.pt' in module.PRETRAINED_SHA256
     module.PREPARE_SOURCE += '\n# edited\n'
     try:
         module.prepare(output / 'tamper-work')
@@ -55,11 +56,12 @@ def run(output):
     receipt = json.loads((output / 'smoke' / 'receipt.json').read_text())
     weights = output / 'smoke' / 'run' / 'train' / 'weights'
     assert receipt['smoke'] and receipt['completed_epochs'] == 1 and not receipt['test_dev_downloaded']
+    assert receipt['status'] == 'complete' and receipt['optimizer']['name'] in ('AdamW', 'MuSGD', 'SGD'), receipt['optimizer']
     assert receipt['checkpoints']['last.pt'] == hashlib.sha256((weights / 'last.pt').read_bytes()).hexdigest()
     assert receipt['labels']['val']['sha256'] == val and receipt['versions']['ultralytics'] == module.ULTRALYTICS
     result = dict(status='passed', checks=['embedded converter identical', 'private GPU kernel metadata',
                   'edited converter refused before writing', 'label mismatch refused before training',
-                  'one smoke epoch with checkpoint and receipt'], receipt=receipt)
+                  'one smoke epoch with checkpoint and receipt', 'model and size set at build', 'optimizer and status recorded'], receipt=receipt)
     (output / 'e2e-receipt.json').write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps(result, indent=2))
 
