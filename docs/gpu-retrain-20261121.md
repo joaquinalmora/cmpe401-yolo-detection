@@ -40,6 +40,6 @@ All checkpoints are scored locally with [`score_gpu_candidate.py`](../score_gpu_
 - **Secondary:** mAP50, per-class mAP50–95, and `best.pt`, which Ultralytics selects on validation fitness and is therefore optimistic.
 - **Deployment:** the final-epoch checkpoint is exported to Core ML FP16 and timed with the existing edge benchmark, next to the baseline's 10.1 ms.
 
-The report states the gain without attributing it to one factor. Relative to the baseline, all of these change at once: model size (n→s), epochs (20→100), batch (2→16), nominal batch for gradient accumulation (`nbs` 2→64), optimizer and learning rate (AdamW at 0.000714 → `auto`, which picks SGD at 0.01 for this many iterations), mosaic closing for the last 10 epochs (`close_mosaic` 0→10) and mixed precision on a GPU. No significance claim is made from one seed.
+The report states the gain without attributing it to one factor. Relative to the baseline, all of these change at once: model size (n→s), epochs (20→100), batch (2→16), nominal batch for gradient accumulation (`nbs` 2→64), optimizer and learning rate (AdamW at 0.000714 → `auto`, which picks MuSGD at 0.01 for this many iterations), mosaic closing for the last 10 epochs (`close_mosaic` 0→10) and mixed precision on a GPU. No significance claim is made from one seed.
 
 Verification limit: the process E2E builds the kernel and trains one CPU epoch on local smoke data. It does not exercise the pip install, archive download and conversion, the GPU path or YOLO11s; the kernel's own checks cover those on Kaggle before training.

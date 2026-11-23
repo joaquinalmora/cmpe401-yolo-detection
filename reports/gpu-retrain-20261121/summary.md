@@ -23,7 +23,7 @@ On the Neural Engine the larger model costs about 0.1 ms more per image (inferen
 
 ## What changed, all at once
 
-Relative to the baseline, all of these change together: model size (n → s), epochs (20 → 100), batch size (2 → 16), nominal batch for gradient accumulation (2 → 64), optimizer and learning rate (AdamW at 0.000714 → SGD at 0.01, chosen by `optimizer=auto`), mosaic closing for the last 10 epochs, and mixed precision on a GPU. The gain cannot be attributed to any one of them. This is one seed, and validation was also used in earlier analyses, so it is development evidence, not an independent held-out result.
+Relative to the baseline, all of these change together: model size (n → s), epochs (20 → 100), batch size (2 → 16), nominal batch for gradient accumulation (2 → 64), optimizer and learning rate (AdamW at 0.000714 → MuSGD at 0.01 with momentum 0.9, chosen by `optimizer=auto` because the run exceeds 10,000 iterations; confirmed in the training log), mosaic closing for the last 10 epochs, and mixed precision on a GPU. The gain cannot be attributed to any one of them. This is one seed, and validation was also used in earlier analyses, so it is development evidence, not an independent held-out result.
 
 ## Run record
 
