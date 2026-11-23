@@ -1,0 +1,73 @@
+{
+  "protocol": "docs/gpu-retrain-20261121.md",
+  "smoke": false,
+  "settings": {
+    "epochs": 100,
+    "imgsz": 640,
+    "batch": 16,
+    "seed": 401,
+    "deterministic": true,
+    "workers": 4,
+    "save_period": 10,
+    "device": 0
+  },
+  "status": "complete",
+  "budget_seconds": 37800.0,
+  "pretrained": "yolo11s.pt",
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "labels": {
+    "train": {
+      "sha256": "38a1facf559c573607c2225ee4a4ae49e15f36d238a43df9c9000703c28acfc6",
+      "files": 6471
+    },
+    "val": {
+      "sha256": "fffb5dcb42173bb5006a536a68c42bd0582e392ea5b03a590e71304ee0c7cd9d",
+      "files": 548
+    }
+  },
+  "archives": {
+    "train": {
+      "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip",
+      "sha256": "86a77eba93137bfc16e4993860de9245b0675c0dba0d3ab98fb458699e256f84",
+      "bytes": 1549875511,
+      "images": 6471,
+      "labels": 6471,
+      "boxes": 343204,
+      "ignored_regions": 10345,
+      "degenerate_boxes_skipped": 1
+    },
+    "val": {
+      "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip",
+      "sha256": "abeea063037e5d20398837deb11084e652402a34ddf4f207bdf541a6f2a35ef9",
+      "bytes": 81638851,
+      "images": 548,
+      "labels": 548,
+      "boxes": 38759,
+      "ignored_regions": 1410,
+      "degenerate_boxes_skipped": 0
+    }
+  },
+  "completed_epochs": 100,
+  "wall_seconds": 10523.2,
+  "checkpoints": {
+    "best.pt": "13b26226fbdaaf0c28cf85c3bd19246022c53e6284c9f985229f680b2b3680be",
+    "epoch0.pt": "52cd1d9c52ace0f86512b4c6101934af7e8158f178e2e6492590c4d03a12f749",
+    "epoch10.pt": "914978916e86761695f9da6cade84b8f20788673a58084c93640c65412c5d425",
+    "epoch20.pt": "a3ee6cc5f5410623cf6ab7249f8086b0f43e0ea30782b42d5f5665bd0bc010db",
+    "epoch30.pt": "72b570ddb45cf563832e61417e1b006a8ca5cf2fe041fbecfd37983e5207fc25",
+    "epoch40.pt": "21e64116ede08d014586409bfd6297403081b9dcb1de36f0725642dd8d845d83",
+    "epoch50.pt": "47c173a755a52cca499cc93afcc3640e35221ec9936ce5f2760af032d3c7f5dc",
+    "epoch60.pt": "0c567c8a4dd9b8fc4adfc47f1f9caeed45e8a701b854660d586060e72d353186",
+    "epoch70.pt": "89bdf75cd149f5e36a114cfdb00ce3d17d7936821ad116424f49da75d4561d18",
+    "epoch80.pt": "4f740ff2e76e1c65610e2bd23106d9c7853d3235e69c3c460d8e480a42d6cbe7",
+    "epoch90.pt": "7dce565162dcec0b75919d5dc7769ec694f6c3c93d42017ee6a0a5cacc9c0694",
+    "last.pt": "22cd2550b76e30603c9b7235ff9804856349c150ad41fd34a7227d9e1bb67ad7"
+  },
+  "device": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.163"
+  },
+  "test_dev_downloaded": false
+}
