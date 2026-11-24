@@ -1,0 +1,72 @@
+{
+  "study": "versions-edge-yolo26s",
+  "protocol": "docs/versions-and-final-20261123.md",
+  "checkpoints": {
+    "640": {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/kaggle-yolo26s-640-20261123/run/train/weights/last.pt",
+      "sha256": "d07a4cc635ff99ea8f6a30e55dc900ed4287035bb14331ddc0a64031b71bbdbb"
+    }
+  },
+  "data": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/data/VisDrone",
+    "train": "images/train",
+    "val": "images/val",
+    "names": {
+      "0": "pedestrian",
+      "1": "people",
+      "2": "bicycle",
+      "3": "car",
+      "4": "van",
+      "5": "truck",
+      "6": "tricycle",
+      "7": "awning-tricycle",
+      "8": "bus",
+      "9": "motor"
+    }
+  },
+  "schedule": [
+    {
+      "resolution": "640",
+      "configuration": "T32",
+      "mode": "full"
+    },
+    {
+      "resolution": "640",
+      "configuration": "C16-ne",
+      "mode": "full"
+    },
+    {
+      "resolution": "640",
+      "configuration": "T32",
+      "mode": "latency"
+    }
+  ],
+  "gate": {
+    "resolution": "640",
+    "expected": 0.22543902456741038,
+    "tolerance": 1e-06
+  },
+  "cooldown_seconds": 30,
+  "raw_images": 8,
+  "validation": {
+    "batch": 1,
+    "rect": false,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 902
+  },
+  "latency": {
+    "images": 32,
+    "warmups": 3,
+    "passes": 3,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "limits": {
+    "gross_seconds": 5400,
+    "configuration_seconds": 1200,
+    "rss_bytes": 3000000000,
+    "sample_seconds": 0.2
+  }
+}
