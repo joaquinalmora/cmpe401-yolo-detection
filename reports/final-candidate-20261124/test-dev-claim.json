@@ -1,0 +1,1 @@
+{"checkpoint": ["yolo11s-960-final", "outputs/kaggle-yolo11s-960-20261123/run/train/weights/last.pt"], "sha256": "f5da362472750997d5d9c3ddc0cf657baa1eeb1c4c9831c15bbc8aeaca9bf313", "imgsz": 960, "max_det": [902, 300], "created": 1795541321.3971689}

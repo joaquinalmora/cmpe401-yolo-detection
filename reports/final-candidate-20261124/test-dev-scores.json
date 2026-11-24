@@ -1,0 +1,280 @@
+{
+  "settings": {
+    "batch": 2,
+    "conf": 0.001,
+    "iou": 0.7,
+    "device": "cpu",
+    "workers": 0,
+    "save_json": false,
+    "plots": false,
+    "verbose": false,
+    "split": "test",
+    "imgsz": 960,
+    "max_det": [
+      902,
+      300
+    ]
+  },
+  "versions": {
+    "python": "3.12.16",
+    "torch": "2.14.0",
+    "ultralytics": "8.4.163"
+  },
+  "scorer_sha256": "78aea598045dc53f201ccce218e1084515285c3e2942dd0789198fa170ba305e",
+  "results": {
+    "yolo11s-960-final-maxdet902": {
+      "checkpoint": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/kaggle-yolo11s-960-20261123/run/train/weights/last.pt",
+      "sha256": "f5da362472750997d5d9c3ddc0cf657baa1eeb1c4c9831c15bbc8aeaca9bf313",
+      "epoch": -1,
+      "max_det": 902,
+      "metrics": {
+        "metrics/precision(B)": 0.5079413039555292,
+        "metrics/recall(B)": 0.40895991025416933,
+        "metrics/mAP50(B)": 0.3784122637097233,
+        "metrics/mAP50-95(B)": 0.21809487687332818,
+        "fitness": 0.21809487687332818
+      },
+      "per_class": [
+        {
+          "Class": "pedestrian",
+          "Images": 1197.0,
+          "Instances": 21006.0,
+          "Box-P": 0.55065,
+          "Box-R": 0.39294,
+          "Box-F1": 0.45861,
+          "mAP50": 0.38765,
+          "mAP75": 0.10164,
+          "mAP50-95": 0.15798
+        },
+        {
+          "Class": "people",
+          "Images": 797.0,
+          "Instances": 6376.0,
+          "Box-P": 0.53831,
+          "Box-R": 0.20467,
+          "Box-F1": 0.29658,
+          "mAP50": 0.21102,
+          "mAP75": 0.02894,
+          "mAP50-95": 0.07379
+        },
+        {
+          "Class": "bicycle",
+          "Images": 377.0,
+          "Instances": 1302.0,
+          "Box-P": 0.29816,
+          "Box-R": 0.19545,
+          "Box-F1": 0.23612,
+          "mAP50": 0.15808,
+          "mAP75": 0.0514,
+          "mAP50-95": 0.07104
+        },
+        {
+          "Class": "car",
+          "Images": 1530.0,
+          "Instances": 28074.0,
+          "Box-P": 0.74712,
+          "Box-R": 0.78322,
+          "Box-F1": 0.76474,
+          "mAP50": 0.77508,
+          "mAP75": 0.55312,
+          "mAP50-95": 0.49885
+        },
+        {
+          "Class": "van",
+          "Images": 1168.0,
+          "Instances": 5771.0,
+          "Box-P": 0.51326,
+          "Box-R": 0.42176,
+          "Box-F1": 0.46304,
+          "mAP50": 0.39213,
+          "mAP75": 0.30443,
+          "mAP50-95": 0.2642
+        },
+        {
+          "Class": "truck",
+          "Images": 750.0,
+          "Instances": 2659.0,
+          "Box-P": 0.49343,
+          "Box-R": 0.47687,
+          "Box-F1": 0.48501,
+          "mAP50": 0.42124,
+          "mAP75": 0.30285,
+          "mAP50-95": 0.27297
+        },
+        {
+          "Class": "tricycle",
+          "Images": 245.0,
+          "Instances": 530.0,
+          "Box-P": 0.2967,
+          "Box-R": 0.38302,
+          "Box-F1": 0.33438,
+          "mAP50": 0.24222,
+          "mAP75": 0.13185,
+          "mAP50-95": 0.1319
+        },
+        {
+          "Class": "awning-tricycle",
+          "Images": 233.0,
+          "Instances": 599.0,
+          "Box-P": 0.39355,
+          "Box-R": 0.26544,
+          "Box-F1": 0.31705,
+          "mAP50": 0.223,
+          "mAP75": 0.12814,
+          "mAP50-95": 0.12753
+        },
+        {
+          "Class": "bus",
+          "Images": 838.0,
+          "Instances": 2940.0,
+          "Box-P": 0.73572,
+          "Box-R": 0.52551,
+          "Box-F1": 0.6131,
+          "mAP50": 0.58056,
+          "mAP75": 0.4704,
+          "mAP50-95": 0.4162
+        },
+        {
+          "Class": "motor",
+          "Images": 794.0,
+          "Instances": 5845.0,
+          "Box-P": 0.5125,
+          "Box-R": 0.44072,
+          "Box-F1": 0.47391,
+          "mAP50": 0.39315,
+          "mAP75": 0.11289,
+          "mAP50-95": 0.16648
+        }
+      ],
+      "max_det_every_batch": true,
+      "wall_seconds": 161.9
+    },
+    "yolo11s-960-final-maxdet300": {
+      "checkpoint": "/Users/joaquinalmora/code/ubc/cmpe401/yolo-detection/outputs/kaggle-yolo11s-960-20261123/run/train/weights/last.pt",
+      "sha256": "f5da362472750997d5d9c3ddc0cf657baa1eeb1c4c9831c15bbc8aeaca9bf313",
+      "epoch": -1,
+      "max_det": 300,
+      "metrics": {
+        "metrics/precision(B)": 0.5081978720578677,
+        "metrics/recall(B)": 0.4088856977241053,
+        "metrics/mAP50(B)": 0.37189128677930794,
+        "metrics/mAP50-95(B)": 0.21566374310490258,
+        "fitness": 0.21566374310490258
+      },
+      "per_class": [
+        {
+          "Class": "pedestrian",
+          "Images": 1197.0,
+          "Instances": 21006.0,
+          "Box-P": 0.55293,
+          "Box-R": 0.39251,
+          "Box-F1": 0.45911,
+          "mAP50": 0.38495,
+          "mAP75": 0.10132,
+          "mAP50-95": 0.15717
+        },
+        {
+          "Class": "people",
+          "Images": 797.0,
+          "Instances": 6376.0,
+          "Box-P": 0.5386,
+          "Box-R": 0.20436,
+          "Box-F1": 0.2963,
+          "mAP50": 0.20339,
+          "mAP75": 0.02858,
+          "mAP50-95": 0.07162
+        },
+        {
+          "Class": "bicycle",
+          "Images": 377.0,
+          "Instances": 1302.0,
+          "Box-P": 0.29816,
+          "Box-R": 0.19545,
+          "Box-F1": 0.23612,
+          "mAP50": 0.15021,
+          "mAP75": 0.05027,
+          "mAP50-95": 0.0684
+        },
+        {
+          "Class": "car",
+          "Images": 1530.0,
+          "Instances": 28074.0,
+          "Box-P": 0.74712,
+          "Box-R": 0.78322,
+          "Box-F1": 0.76474,
+          "mAP50": 0.76999,
+          "mAP75": 0.55175,
+          "mAP50-95": 0.49676
+        },
+        {
+          "Class": "van",
+          "Images": 1168.0,
+          "Instances": 5771.0,
+          "Box-P": 0.51326,
+          "Box-R": 0.42176,
+          "Box-F1": 0.46304,
+          "mAP50": 0.38591,
+          "mAP75": 0.3016,
+          "mAP50-95": 0.26108
+        },
+        {
+          "Class": "truck",
+          "Images": 750.0,
+          "Instances": 2659.0,
+          "Box-P": 0.49343,
+          "Box-R": 0.47687,
+          "Box-F1": 0.48501,
+          "mAP50": 0.41649,
+          "mAP75": 0.30132,
+          "mAP50-95": 0.27081
+        },
+        {
+          "Class": "tricycle",
+          "Images": 245.0,
+          "Instances": 530.0,
+          "Box-P": 0.2967,
+          "Box-R": 0.38302,
+          "Box-F1": 0.33438,
+          "mAP50": 0.23906,
+          "mAP75": 0.13131,
+          "mAP50-95": 0.13087
+        },
+        {
+          "Class": "awning-tricycle",
+          "Images": 233.0,
+          "Instances": 599.0,
+          "Box-P": 0.39355,
+          "Box-R": 0.26544,
+          "Box-F1": 0.31705,
+          "mAP50": 0.20826,
+          "mAP75": 0.12517,
+          "mAP50-95": 0.12179
+        },
+        {
+          "Class": "bus",
+          "Images": 838.0,
+          "Instances": 2940.0,
+          "Box-P": 0.73572,
+          "Box-R": 0.52551,
+          "Box-F1": 0.6131,
+          "mAP50": 0.57433,
+          "mAP75": 0.46959,
+          "mAP50-95": 0.41402
+        },
+        {
+          "Class": "motor",
+          "Images": 794.0,
+          "Instances": 5845.0,
+          "Box-P": 0.5125,
+          "Box-R": 0.44072,
+          "Box-F1": 0.47391,
+          "mAP50": 0.38632,
+          "mAP75": 0.11207,
+          "mAP50-95": 0.1641
+        }
+      ],
+      "max_det_every_batch": true,
+      "wall_seconds": 149.8
+    }
+  }
+}
