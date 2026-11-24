@@ -1,0 +1,46 @@
+{
+  "protocol": "docs/versions-and-final-20261123.md",
+  "rule": "highest validation mAP50-95 of the four final-epoch checkpoints, frozen scorer at training image size, cap 902",
+  "pool": {
+    "yolo11s-640": {
+      "val_map50_95": 0.22075856106601413,
+      "imgsz": 640,
+      "checkpoint_sha256": "22cd2550b76e30603c9b7235ff9804856349c150ad41fd34a7227d9e1bb67ad7",
+      "path": "outputs/kaggle-run2-20261123/run/train/weights/last.pt"
+    },
+    "yolov8s-640": {
+      "val_map50_95": 0.22389515621838602,
+      "imgsz": 640,
+      "checkpoint_sha256": "2b8aed0e1cbb24e0270b82a1ac66f741c6b939d92eb942ba3e18b013b2a90eac",
+      "path": "outputs/kaggle-yolov8s-640-20261123/run/train/weights/last.pt"
+    },
+    "yolo26s-640": {
+      "val_map50_95": 0.22543902456741038,
+      "imgsz": 640,
+      "checkpoint_sha256": "d07a4cc635ff99ea8f6a30e55dc900ed4287035bb14331ddc0a64031b71bbdbb",
+      "path": "outputs/kaggle-yolo26s-640-20261123/run/train/weights/last.pt"
+    },
+    "yolo11s-960": {
+      "val_map50_95": 0.2829307739938672,
+      "imgsz": 960,
+      "checkpoint_sha256": "f5da362472750997d5d9c3ddc0cf657baa1eeb1c4c9831c15bbc8aeaca9bf313",
+      "path": "outputs/kaggle-yolo11s-960-20261123/run/train/weights/last.pt"
+    }
+  },
+  "chosen": "yolo11s-960",
+  "chosen_checkpoint_sha256": "f5da362472750997d5d9c3ddc0cf657baa1eeb1c4c9831c15bbc8aeaca9bf313",
+  "test_dev": {
+    "scorer": "score_gpu_candidate.py",
+    "scorer_sha256": "78aea598045dc53f201ccce218e1084515285c3e2942dd0789198fa170ba305e",
+    "split": "test",
+    "imgsz": 960,
+    "max_det": [
+      902,
+      300
+    ],
+    "primary_max_det": 902,
+    "claim": "outputs/final-test-dev-20261124.claim",
+    "images": 1610
+  },
+  "test_dev_scored": false
+}
