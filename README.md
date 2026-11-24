@@ -4,6 +4,8 @@ Small-object drone detection (VisDrone) with YOLO11, taken from laptop training 
 
 ## At a glance
 
+- **New final candidate: 0.216 test-dev mAP50–95, 1.76× the October final (0.122).** YOLO11s trained at 960 pixels on a free Kaggle GPU was chosen on validation (0.283) from four candidates, then scored once on test-dev. It runs at 23 ms per image on the Neural Engine, about 43 fps. [Final candidate](reports/final-candidate-20261124/summary.md)
+- **YOLO version comparison (Part V):** YOLOv8s, YOLO11s and YOLO26s trained with the same settings scored within 0.005 validation mAP50–95 of each other, and all run at about 10 ms on the Neural Engine. [Comparison table](reports/versions-20261123/summary.md)
 - **49% more accurate at the same on-device speed.** A YOLO11s retrained for 100 epochs on a free Kaggle GPU reached 0.221 validation mAP50–95, against 0.149 for the course baseline. On the Neural Engine it runs at 10.5 ms per image, the same as the smaller baseline. [GPU retraining result](reports/gpu-retrain-20261121/summary.md)
 - **4.4× faster on the Apple Neural Engine.** The same weights exported to Core ML FP16 run at 10.1 ms per image instead of 44.1 ms in PyTorch, keeping 99.1% of validation mAP50–95. The ONNX export matches PyTorch to 0.0009 px.
 - **A native Mac video player** draws detections at presentation time and measures dropped frames and draw delay. At 12 fps, the 640 model met the frame deadline on 116 of 120 frames.
