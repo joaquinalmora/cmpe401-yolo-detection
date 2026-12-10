@@ -19,9 +19,9 @@ In installed `.venv/lib/python3.12/site-packages/ultralytics/models/yolo/detect/
 
 Training invokes this check in `models/yolo/detect/train.py` line 215 with train/validation datasets. Standalone validation invokes it in `models/yolo/detect/val.py` line 121 for the evaluated split. The logs state the actual changes:
 
-- [640 training log](../outputs/overnight-640-20261014/training.log), line 50: `Setting max_det=902` (train 902, val 317).
-- [320 training log](../outputs/overnight-320-20261014/training.log), line 48: `Setting max_det=902` (train 902, val 317).
-- [Final worker log](../outputs/final-test-dev-640-20261015/worker.log), line 10: `Setting max_det=461` (test 461).
+- 640 training log, line 50: `Setting max_det=902` (train 902, val 317).
+- 320 training log, line 48: `Setting max_det=902` (train 902, val 317).
+- Final worker log, line 10: `Setting max_det=461` (test 461).
 
 Direct diagnostics call `YOLO.predict`, not `YOLO.val`. Installed `models/yolo/detect/predict.py` lines 54–60 passes `self.args.max_det` directly to NMS; no dataset-count validator check is invoked. The diagnostic cache records max_det 300, and the diagnostic CLI supplies 300. Thus the fixed-threshold diagnostic method remains confidence 0.25 / NMS IoU 0.7 / cap 300. This source audit made no model calls or test-dev reruns.
 

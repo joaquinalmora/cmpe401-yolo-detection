@@ -19,4 +19,4 @@ All cells use confidence 0.001, NMS IoU 0.7, batch 2, effective max_det 902, CPU
 
 The full study took **63.1seconds**, with **0.689GB** peak sampled process-tree RSS, below its 600s / 3 GB limits.
 
-[Independent verification](resolution-matrix-20261015-verification.json) · [original study receipt](../outputs/resolution-matrix-full-20261015/receipt.json) · [method and reproduction](../docs/resolution-matrix.md). Future size/class/localization analysis can reuse detections.npz without another model pass.
+[Independent verification](resolution-matrix-20261015-verification.json) · original study receipt · [method and reproduction](../docs/resolution-matrix.md). Future size/class/localization analysis can reuse detections.npz without another model pass.

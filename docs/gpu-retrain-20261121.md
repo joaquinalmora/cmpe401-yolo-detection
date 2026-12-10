@@ -6,7 +6,7 @@ Independent review: approved with changes, all applied below.
 
 How much validation accuracy does a larger model with a GPU-scale training budget add over the course baseline, and what does it cost on the Apple Neural Engine? The course baseline is YOLO11n, 20 epochs on a laptop CPU at batch 2: 0.14850 validation mAP50–95 ([baseline report](../reports/baseline-640-2026-10-15.md)).
 
-This is a development comparison on the VisDrone **validation** split. VisDrone test-dev is closed ([claim](../outputs/final-test-dev.claim)) and is neither downloaded nor scored. Earlier studies already used validation for analysis, so these numbers are validation evidence, not an independent held-out result.
+This is a development comparison on the VisDrone **validation** split. VisDrone test-dev is closed (claim) and is neither downloaded nor scored. Earlier studies already used validation for analysis, so these numbers are validation evidence, not an independent held-out result.
 
 ## Candidate (fixed before training)
 

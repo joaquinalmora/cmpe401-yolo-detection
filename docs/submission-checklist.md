@@ -1,6 +1,6 @@
 # YOLO project: deliverable checklist
 
-Instructor-defined project 1 (with time series, 30% of the course combined), due December 13, 2026. The brief asks for a baseline, fitting analysis, at least one controlled experiment, a theory-grounded improvement cycle, optional multi-version comparison, and reproducible results on GitHub. Open actions, owners and deadlines are in the [course handoff](../../HANDOFF.md#submission-to-do).
+Instructor-defined project 1 (with time series, 30% of the course combined), due December 13, 2026. The brief asks for a baseline, fitting analysis, at least one controlled experiment, a theory-grounded improvement cycle, optional multi-version comparison, and reproducible results on GitHub. Open actions, owners and deadlines are in the course handoff.
 
 | Brief part | Evidence | State |
 | --- | --- | --- |

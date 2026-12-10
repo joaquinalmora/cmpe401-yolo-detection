@@ -21,4 +21,4 @@ The 548 images include all 32 pilot images and historically exposed validation c
 
 Next: retain 960 as the measured development tradeoff, document failure cases, and prioritize the planned time-series references. Do not open another blind resolution/tile grid or choose a new setting from these outcomes. Fresh external/source-held-out evaluation requires a separately frozen protocol; existing final receipts stay intact.
 
-[Frozen follow-up](../../docs/spatial-confirmation.md) · [Pilot and selection](../spatial-detail-20261015/summary.md) · [Verification](verification.json) · [All metrics](results.json) · [Raw receipts](../../outputs/spatial-confirm-20261015/). Recreate from caches with `.venv/bin/python -B report_spatial_confirm.py`.
+[Frozen follow-up](../../docs/spatial-confirmation.md) · [Pilot and selection](../spatial-detail-20261015/summary.md) · [Verification](verification.json) · [All metrics](results.json) · Raw receipts. Recreate from caches with `.venv/bin/python -B report_spatial_confirm.py`.

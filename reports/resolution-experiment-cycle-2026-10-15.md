@@ -8,7 +8,7 @@ VisDrone aerial images contain many small objects: 26,586 of 38,759 validation G
 
 Both YOLO11n models trained on the same 6,471 images for 20 epochs, using the same pretrained weights, seed 401, batch 2 / nominal batch 2, AdamW policy, augmentation policy, two CPU numerical threads and 548-image validation split. The 640 run executed first, followed by 320; describing 320→640 as the improvement direction does not imply an invented historical order. Resolution and output paths were the only changed settings. Validation-selected checkpoints were epoch 20 at 640 and epoch 16 at 320. Test-dev played no role.
 
-[Verified settings and checkpoint evidence](resolution-comparison-20261015-verification.json) · [640 receipt](../outputs/overnight-640-20261014/receipt.json) · [320 receipt](../outputs/overnight-320-20261014/receipt.json).
+[Verified settings and checkpoint evidence](resolution-comparison-20261015-verification.json) · 640 receipt · 320 receipt.
 
 ## Evaluation and conclusion
 

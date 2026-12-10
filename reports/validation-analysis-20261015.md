@@ -65,7 +65,7 @@ Latency measures the same frozen 32 sorted images, one-image filepath decoding/p
 
 Prediction caches retain checkpoint/receipt/source/image/label hashes. `analyze_detection.py analyze` reproduces matching without model imports. Synthetic public CLI E2E covers duplicate/class/threshold/boundary/empty cases. The external supervisor completed both passes in 28.60 seconds, peak sampled tree RSS 513 MB / 510 MB, within 600 seconds and 3 GB. Test-dev was not scored.
 
-- [640 cache](../outputs/validation-analysis-640-20261015/predictions.json)
-- [320 cache](../outputs/validation-analysis-320-20261015/predictions.json)
-- [Supervisor receipt](../outputs/validation-analysis-supervisor-20261015.json)
+- 640 cache
+- 320 cache
+- Supervisor receipt
 - [Method and rerun commands](../docs/validation-analysis.md)
